@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Austrian Economy Dashboard: new data</title>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/</link>
+  <atom:link href="https://stefangirstmair.github.io/at-economy-dashboard/feed.xml" rel="self" type="application/rss+xml" />
+  <description>A short summary of each new figure for Austria: growth, labor market, prices, tourism, housing and public finances.</description>
+  <language>en</language>
+  <item>
+  <title>Retail trade volume, y/y: 0.7% in Oct 2026</title>
+  <description>Up from −0.1% in Sep 2026. 10-year average: 0.4%. Euro area: 0.3%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">retail_trade.AT/Oct 2026</guid>
+  <pubDate>Mon, 21 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Construction output, y/y: 4.3% in Oct 2026</title>
+  <description>Up from 3.9% in Sep 2026. 10-year average: 2.5%. Euro area: −3.2%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">construction.AT/Oct 2026</guid>
+  <pubDate>Mon, 21 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Real GDP growth, y/y: 0.4% in 2026 Q3</title>
+  <description>Down from 0.7% in 2026 Q2. 10-year average: 1.2%. Euro area: 1.3%. On the previous quarter: 0.2%. Largest contributions, q/q: net exports +0.5 pp, inventories −0.3 pp.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">gdp_real.AT/2026 Q3</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Unemployment rate: 6.6% in Oct 2026</title>
+  <description>Up from 6.4% in Sep 2026. 10-year average: 5.5%. Euro area: 6.6%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">unemp_rate.AT/Oct 2026</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Employment, y/y: −0.4% in 2026 Q3</title>
+  <description>Down from −0.2% in 2026 Q2. Lowest since 2021 Q1. 10-year average: 0.9%. Euro area: 0.4%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">employment.AT/2026 Q3</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Unit labor costs, y/y: 1.8% in 2026 Q3</title>
+  <description>Up from 1.7% in 2026 Q2. 10-year average: 3.5%. Euro area: 2.3%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">ulc.AT/2026 Q3</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>GDP per person, % of EU average: 118.2% in 2025</title>
+  <description>Down from 119.7% in 2024. Lowest since the series began in 1995. 10-year average: 122.6%. Euro area: 103.2%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">gdp_pc_pps.AT/2025</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>HICP inflation: 3.0% in Nov 2026</title>
+  <description>Down from 3.5% in Oct 2026. 10-year average: 3.6%. Euro area: 3.7%. Largest contributions: services +2.1 pp, energy +0.9 pp.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/inflation/</link>
+  <guid isPermaLink="false">hicp.AT/Nov 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Core inflation: 2.9% in Nov 2026</title>
+  <description>Unchanged from Oct 2026. 10-year average: 3.2%. Euro area: 2.4%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/inflation/</link>
+  <guid isPermaLink="false">hicp_core.AT/Nov 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Industrial production, y/y: 2.0% in Oct 2026</title>
+  <description>Up from 1.9% in Sep 2026. 10-year average: 2.2%. Euro area: −0.4%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">industrial_production.AT/Oct 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Labor cost index, y/y: 1.9% in 2026 Q3</title>
+  <description>Down from 3.4% in 2026 Q2. Lowest since 2021 Q4. 10-year average: 4.5%. Euro area: 3.4%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">lci.AT/2026 Q3</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Rents, y/y: 4.3% in Nov 2026</title>
+  <description>Up from 3.6% in Oct 2026. 10-year average: 4.1%. Euro area: 2.5%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/housing/</link>
+  <guid isPermaLink="false">rents.AT/Nov 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Job vacancy rate: 2.8% in 2026 Q3</title>
+  <description>Unchanged from 2026 Q2. 10-year average: 3.6%. Euro area: 2.1%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">jvr.AT/2026 Q3</guid>
+  <pubDate>Wed, 16 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Collectively agreed wages, y/y: 2.7% in Nov 2026</title>
+  <description>Down from 2.8% in Oct 2026. 10-year average: 3.6%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/labor-market/</link>
+  <guid isPermaLink="false">wages.AT/Nov 2026</guid>
+  <pubDate>Tue, 15 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Goods exports, y/y, 3-month average: 7.6% in Sep 2026</title>
+  <description>Down from 11.2% in Aug 2026. 10-year average: 4.6%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">goods_exports.AT/Sep 2026</guid>
+  <pubDate>Tue, 15 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>10-year government bond yield: 3.6% in Nov 2026</title>
+  <description>Down from 3.7% in Oct 2026. 10-year average: 1.5%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/public-finances/</link>
+  <guid isPermaLink="false">gov_yield.AT/Nov 2026</guid>
+  <pubDate>Fri, 11 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Overnight stays, y/y: 0.7% in Oct 2026</title>
+  <description>Down from 6.2% in Sep 2026. 10-year average: 4.2%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/tourism/</link>
+  <guid isPermaLink="false">nights.AT/Oct 2026</guid>
+  <pubDate>Fri, 04 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Economic sentiment (average = 100): 95.9 in Nov 2026</title>
+  <description>Up from 94.6 in Oct 2026. Highest since Feb 2023. 10-year average: 99.3. Euro area: 95.8.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">esi.AT/Nov 2026</guid>
+  <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Government debt, % of GDP: 83.6% in 2026 Q2</title>
+  <description>Up from 82.7% in 2026 Q1. Highest since 2021 Q3. 10-year average: 79.8%. Euro area: 88.8%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/public-finances/</link>
+  <guid isPermaLink="false">gov_debt.AT/2026 Q2</guid>
+  <pubDate>Thu, 12 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Current account, % of GDP, 4-quarter average: 2.1% in 2026 Q2</title>
+  <description>Down from 2.2% in 2026 Q1. Lowest since 2023 Q4. 10-year average: 1.7%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/growth/</link>
+  <guid isPermaLink="false">current_account.AT/2026 Q2</guid>
+  <pubDate>Thu, 29 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Government balance, % of GDP, 4-quarter average: −3.6% in 2026 Q2</title>
+  <description>Up from −3.8% in 2026 Q1. Highest since 2024 Q2. 10-year average: −3.1%. Euro area: −3.2%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/public-finances/</link>
+  <guid isPermaLink="false">gov_balance.AT/2026 Q2</guid>
+  <pubDate>Wed, 21 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>House prices, y/y: 5.1% in 2026 Q2</title>
+  <description>Up from 2.8% in 2026 Q1. Highest since 2022 Q4. 10-year average: 5.2%. Euro area: 4.0%.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/housing/</link>
+  <guid isPermaLink="false">house_prices.AT/2026 Q2</guid>
+  <pubDate>Thu, 01 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+</channel>
+</rss>

@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Austrian Economy Dashboard: GDP, Inflation, Labor Market</title>
+  <meta name="description" content="Austria's GDP, inflation, wages, unemployment, tourism, house prices and public debt, compared with Germany, Italy and the euro area. Official data, updated daily." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/at-economy-dashboard/" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Austrian Economy Dashboard" />
+  <meta property="og:title" content="Austrian Economy Dashboard" />
+  <meta property="og:description" content="Growth, labor market, inflation, tourism, housing and public finances in Austria, compared with Germany, Italy and the euro area. A personal project by Stefan Girstmair, updated daily." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="en_US" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/at-economy-dashboard/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/at-economy-dashboard/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Austrian Economy Dashboard: inflation in Austria, Germany and the euro area" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. Licence: CC BY 4.0 (the compilation; sources' terms for the statistics). -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "name": "Austrian Economy Dashboard",
+        "url": "https://stefangirstmair.github.io/at-economy-dashboard/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Dataset",
+        "name": "Austrian macroeconomic indicators: growth, labor market, inflation and tourism",
+        "description": "Monthly and quarterly indicators for Austria, compared with Germany, Italy and the euro area: real GDP and its expenditure components, industrial production, retail trade, economic sentiment, unemployment, employment, job vacancies, collectively agreed wages and HICP inflation, including core inflation and its main components. Also overnight stays, house prices, rents, mortgage rates, housing loans, government debt and balance, and bond yields. Compiled from Eurostat, Statistics Austria and the ECB and updated every weekday. A personal project, not an official publication of Lietuvos bankas.",
+        "url": "https://stefangirstmair.github.io/at-economy-dashboard/",
+        "creator": { "@type": "Person", "name": "Stefan Girstmair", "url": "https://stefangirstmair.github.io/" },
+        "isBasedOn": ["https://ec.europa.eu/eurostat", "https://www.statistik.at/en/", "https://data.ecb.europa.eu/"],
+        "license": "https://creativecommons.org/licenses/by/4.0/",
+        "creditText": "Stefan Girstmair, Austrian Economy Dashboard; source data: Eurostat, Statistics Austria and the ECB",
+        "isAccessibleForFree": true,
+        "spatialCoverage": ["Austria", "Germany", "Italy", "Euro area"],
+        "keywords": ["Austria", "GDP", "HICP inflation", "core inflation", "unemployment", "wages", "job vacancies", "tourism", "overnight stays", "euro area"]
+      }
+    ]
+  }
+  </script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Austrian Economy Dashboard: new data" href="feed.xml" />
+  <link rel="stylesheet" href="assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="vendor/d3-7.9.0.min.js"></script>
+  <script defer src="vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Austrian Economy Dashboard</h1>
+        <p class="lede">Growth, labor market, inflation and tourism in Austria, compared with Germany, Italy and the euro area.
+          A personal project, not an official publication of Lietuvos bankas.</p>
+        <p id="updated">Loading…</p>
+      </div>
+      <button id="theme-toggle" class="theme-toggle" type="button">Dark mode</button>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Sections">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="#overview" class="active" aria-current="page">Overview</a></li>
+        <li><a href="growth/">Growth</a></li>
+        <li><a href="labor-market/">Labor market</a></li>
+        <li><a href="inflation/">Inflation</a></li>
+        <li><a href="tourism/">Tourism</a></li>
+        <li><a href="housing/">Housing</a></li>
+        <li><a href="public-finances/">Public finances</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <main id="content">
+    <noscript><p>The charts need JavaScript. What the dashboard covers is described below.</p></noscript>
+    <p class="loading">Loading data…</p>
+  </main>
+
+  <!-- Static text: outside #content, which app.js replaces when the data have loaded -->
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>About this dashboard</h2>
+      <p>This dashboard tracks the Austrian economy through the indicators that economists, analysts and journalists
+        follow most closely: real GDP and the expenditure components behind its growth, industrial production, retail
+        trade and sentiment, unemployment, employment, job vacancies and wages, and consumer price inflation (HICP),
+        including core inflation and its main components, tourism, house prices and rents, and public finances. Where the data allow it, Austria is shown next to Germany,
+        Italy and the euro area, so that each reading can be judged against its neighbors rather than in
+        isolation.</p>
+      <p>The data come from <a href="https://ec.europa.eu/eurostat">Eurostat</a> and
+        <a href="https://www.statistik.at/en/">Statistics Austria</a> (bank interest rates and loans: the <a href="https://data.ecb.europa.eu/">ECB</a>) and are downloaded again every day; growth rates
+        are computed from the published levels and checked against Eurostat's own. Every chart can be switched to a
+        table or downloaded as CSV, and the release calendar lists the next scheduled publications. The dashboard
+        contains no forecasts.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Sources: <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a>, <a href="https://www.statistik.at/en/" rel="noopener">Statistics Austria</a> and the <a href="https://data.ecb.europa.eu/" rel="noopener">ECB</a>. Growth rates are computed from the published levels and checked against Eurostat's own rates.</p>
+      <p>The compilation, transformations and charts are licensed under <a href="https://creativecommons.org/licenses/by/4.0/" rel="license noopener">CC BY 4.0</a>; please credit &ldquo;Stefan Girstmair, Austrian Economy Dashboard&rdquo;. The underlying statistics remain subject to the reuse terms of the ECB, <a href="https://ec.europa.eu/eurostat/help/copyright-notice" rel="noopener">Eurostat</a> and Statistics Austria, which ask that the source be acknowledged. None of these sources is responsible for the transformed figures.</p>
+      <p>A personal project by Stefan Girstmair, built in spare time and updated automatically every day. It is not an
+        official publication of Lietuvos bankas or any other institution, nor endorsed by them, and the views and any
+        errors are my own. For official analysis and forecasts, see the
+        <a href="https://www.oenb.at/en/" rel="noopener">Oesterreichische Nationalbank</a> and <a href="https://www.wifo.ac.at/en/" rel="noopener">WIFO</a>.
+        See also my <a href="https://stefangirstmair.github.io/lt-economy-dashboard/">Lithuanian Economy Dashboard</a>.</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">Website</a></p>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,384 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Austrian Economy Dashboard//Release calendar//EN
+CALSCALE:GREGORIAN
+X-WR-CALNAME:Austrian economy: data releases
+BEGIN:VEVENT
+UID:statistics-austria-overnight-stays-austria-nov-2026@at-economy-dashboard
+DTSTAMP:20261223T080000Z
+DTSTART:20261223T080000Z
+DTEND:20261223T081500Z
+SUMMARY:Overnight stays\, Austria (Nov 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-government-debt-austria-q3-2026@at-economy-dashboard
+DTSTAMP:20261230T080000Z
+DTSTART:20261230T080000Z
+DTEND:20261230T081500Z
+SUMMARY:Government debt\, Austria (Q3 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-industry-and-construction-flash-austria-nov-2026@at-economy-dashboard
+DTSTAMP:20261230T080000Z
+DTSTART:20261230T080000Z
+DTEND:20261230T081500Z
+SUMMARY:Industry and construction flash\, Austria (Nov 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-unemployment-rate-austria-nov-2026@at-economy-dashboard
+DTSTAMP:20270105T080000Z
+DTSTART:20270105T080000Z
+DTEND:20270105T081500Z
+SUMMARY:Unemployment rate\, Austria (Nov 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-dec-2026@at-economy-dashboard
+DTSTAMP:20270106T110000Z
+DTSTART:20270106T110000Z
+DTEND:20270106T111500Z
+SUMMARY:HICP flash\, euro area countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-hicp-and-cpi-flash-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270107T080000Z
+DTSTART:20270107T080000Z
+DTEND:20270107T081500Z
+SUMMARY:HICP and CPI flash\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-nov-2026@at-economy-dashboard
+DTSTAMP:20270107T110000Z
+DTSTART:20270107T110000Z
+DTEND:20270107T111500Z
+SUMMARY:Unemployment\, EU countries (Nov 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-retail-trade-austria-nov-2026@at-economy-dashboard
+DTSTAMP:20270108T080000Z
+DTSTART:20270108T080000Z
+DTEND:20270108T081500Z
+SUMMARY:Retail trade\, Austria (Nov 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-dec-2026@at-economy-dashboard
+DTSTAMP:20270108T110000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T111500Z
+SUMMARY:Economic sentiment and confidence (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-nov-2026@at-economy-dashboard
+DTSTAMP:20270108T110000Z
+DTSTART:20270108T110000Z
+DTEND:20270108T111500Z
+SUMMARY:Retail trade volume\, EU countries (Nov 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-goods-exports-and-imports-austria-oct-2026@at-economy-dashboard
+DTSTAMP:20270111T080000Z
+DTSTART:20270111T080000Z
+DTEND:20270111T081500Z
+SUMMARY:Goods exports and imports\, Austria (Oct 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-house-prices-eu-countries-q3-2026@at-economy-dashboard
+DTSTAMP:20270111T110000Z
+DTSTART:20270111T110000Z
+DTEND:20270111T111500Z
+SUMMARY:House prices\, EU countries (Q3 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-nov-2026@at-economy-dashboard
+DTSTAMP:20270114T110000Z
+DTSTART:20270114T110000Z
+DTEND:20270114T111500Z
+SUMMARY:Industrial production\, EU countries (Nov 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-agreed-wages-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270115T080000Z
+DTSTART:20270115T080000Z
+DTEND:20270115T081500Z
+SUMMARY:Agreed wages\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-hicp-and-cpi-by-component-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270119T080000Z
+DTSTART:20270119T080000Z
+DTEND:20270119T081500Z
+SUMMARY:HICP and CPI by component\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-eu-countries-q3-2026@at-economy-dashboard
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000Z
+DTEND:20270119T111500Z
+SUMMARY:GDP and employment\, EU countries (Q3 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-by-component-eu-countries-dec-2026@at-economy-dashboard
+DTSTAMP:20270119T110000Z
+DTSTART:20270119T110000Z
+DTEND:20270119T111500Z
+SUMMARY:HICP by component\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-government-debt-and-balance-eu-countries-q3-2026@at-economy-dashboard
+DTSTAMP:20270122T110000Z
+DTSTART:20270122T110000Z
+DTEND:20270122T111500Z
+SUMMARY:Government debt and balance\, EU countries (Q3 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-jan-2027@at-economy-dashboard
+DTSTAMP:20270128T110000Z
+DTSTART:20270128T110000Z
+DTEND:20270128T111500Z
+SUMMARY:Economic sentiment and confidence (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-industry-and-construction-flash-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270129T080000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T081500Z
+SUMMARY:Industry and construction flash\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-overnight-stays-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270129T080000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T081500Z
+SUMMARY:Overnight stays\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-unemployment-rate-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270129T080000Z
+DTSTART:20270129T080000Z
+DTEND:20270129T081500Z
+SUMMARY:Unemployment rate\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-preliminary-flash-euro-area-q4-2026@at-economy-dashboard
+DTSTAMP:20270129T110000Z
+DTSTART:20270129T110000Z
+DTEND:20270129T111500Z
+SUMMARY:GDP preliminary flash\, euro area (Q4 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-dec-2026@at-economy-dashboard
+DTSTAMP:20270201T110000Z
+DTSTART:20270201T110000Z
+DTEND:20270201T111500Z
+SUMMARY:Unemployment\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-jan-2027@at-economy-dashboard
+DTSTAMP:20270202T110000Z
+DTSTART:20270202T110000Z
+DTEND:20270202T111500Z
+SUMMARY:HICP flash\, euro area countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-hicp-and-cpi-flash-austria-jan-2027@at-economy-dashboard
+DTSTAMP:20270204T080000Z
+DTSTART:20270204T080000Z
+DTEND:20270204T081500Z
+SUMMARY:HICP and CPI flash\, Austria (Jan 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-retail-trade-austria-dec-2026@at-economy-dashboard
+DTSTAMP:20270205T080000Z
+DTSTART:20270205T080000Z
+DTEND:20270205T081500Z
+SUMMARY:Retail trade\, Austria (Dec 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-dec-2026@at-economy-dashboard
+DTSTAMP:20270205T110000Z
+DTSTART:20270205T110000Z
+DTEND:20270205T111500Z
+SUMMARY:Retail trade volume\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-goods-exports-and-imports-austria-nov-2026@at-economy-dashboard
+DTSTAMP:20270208T080000Z
+DTSTART:20270208T080000Z
+DTEND:20270208T081500Z
+SUMMARY:Goods exports and imports\, Austria (Nov 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-job-vacancies-austria-q4-2026@at-economy-dashboard
+DTSTAMP:20270211T080000Z
+DTSTART:20270211T080000Z
+DTEND:20270211T081500Z
+SUMMARY:Job vacancies\, Austria (Q4 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-industrial-production-eu-countries-dec-2026@at-economy-dashboard
+DTSTAMP:20270212T110000Z
+DTSTART:20270212T110000Z
+DTEND:20270212T111500Z
+SUMMARY:Industrial production\, EU countries (Dec 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-agreed-wages-austria-jan-2027@at-economy-dashboard
+DTSTAMP:20270215T080000Z
+DTSTART:20270215T080000Z
+DTEND:20270215T081500Z
+SUMMARY:Agreed wages\, Austria (Jan 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-flash-euro-area-q4-2026@at-economy-dashboard
+DTSTAMP:20270215T110000Z
+DTSTART:20270215T110000Z
+DTEND:20270215T111500Z
+SUMMARY:GDP and employment flash\, euro area (Q4 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-overnight-stays-austria-jan-2027@at-economy-dashboard
+DTSTAMP:20270224T080000Z
+DTSTART:20270224T080000Z
+DTEND:20270224T081500Z
+SUMMARY:Overnight stays\, Austria (Jan 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-by-component-eu-countries-jan-2027@at-economy-dashboard
+DTSTAMP:20270224T110000Z
+DTSTART:20270224T110000Z
+DTEND:20270224T111500Z
+SUMMARY:HICP by component\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-hicp-and-cpi-by-component-austria-jan-2027@at-economy-dashboard
+DTSTAMP:20270225T080000Z
+DTSTART:20270225T080000Z
+DTEND:20270225T081500Z
+SUMMARY:HICP and CPI by component\, Austria (Jan 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-economic-sentiment-and-confidence-feb-2027@at-economy-dashboard
+DTSTAMP:20270225T110000Z
+DTSTART:20270225T110000Z
+DTEND:20270225T111500Z
+SUMMARY:Economic sentiment and confidence (Feb 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-industry-and-construction-flash-austria-jan-2027@at-economy-dashboard
+DTSTAMP:20270302T080000Z
+DTSTART:20270302T080000Z
+DTEND:20270302T081500Z
+SUMMARY:Industry and construction flash\, Austria (Jan 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-hicp-flash-euro-area-countries-feb-2027@at-economy-dashboard
+DTSTAMP:20270302T110000Z
+DTSTART:20270302T110000Z
+DTEND:20270302T111500Z
+SUMMARY:HICP flash\, euro area countries (Feb 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-unemployment-eu-countries-jan-2027@at-economy-dashboard
+DTSTAMP:20270304T110000Z
+DTSTART:20270304T110000Z
+DTEND:20270304T111500Z
+SUMMARY:Unemployment\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-gdp-and-employment-eu-countries-q4-2026@at-economy-dashboard
+DTSTAMP:20270305T110000Z
+DTSTART:20270305T110000Z
+DTEND:20270305T111500Z
+SUMMARY:GDP and employment\, EU countries (Q4 2026)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eurostat-retail-trade-volume-eu-countries-jan-2027@at-economy-dashboard
+DTSTAMP:20270305T110000Z
+DTSTART:20270305T110000Z
+DTEND:20270305T111500Z
+SUMMARY:Retail trade volume\, EU countries (Jan 2027)
+DESCRIPTION:Source: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
