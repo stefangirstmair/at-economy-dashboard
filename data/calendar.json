@@ -495,6 +495,45 @@
             "title": "HICP flash, euro area countries"
         },
         {
+            "key": true,
+            "utc": "2027-03-03T08:00:00",
+            "flash": false,
+            "time": "09:00",
+            "concept": "gdp_contrib_total",
+            "date": "2027-03-03",
+            "source": "Statistics Austria",
+            "period": "Q4 2026",
+            "section": "growth",
+            "status": "",
+            "title": "GDP with components, Austria"
+        },
+        {
+            "key": true,
+            "utc": "2027-03-03T08:00:00",
+            "flash": true,
+            "time": "09:00",
+            "concept": "hicp",
+            "date": "2027-03-03",
+            "source": "Statistics Austria",
+            "period": "Feb 2027",
+            "section": "inflation",
+            "status": "",
+            "title": "HICP and CPI flash, Austria"
+        },
+        {
+            "key": true,
+            "utc": "2027-03-03T08:00:00",
+            "flash": false,
+            "time": "09:00",
+            "concept": "unemp_rate",
+            "date": "2027-03-03",
+            "source": "Statistics Austria",
+            "period": "Jan 2027",
+            "section": "labour",
+            "status": "",
+            "title": "Unemployment rate, Austria"
+        },
+        {
             "key": false,
             "utc": "2027-03-04T11:00:00",
             "flash": false,
@@ -537,11 +576,11 @@
     "errors": [
     ],
     "covered_to": {
-        "Statistics Austria": "2027-03-02",
+        "Statistics Austria": "2027-03-03",
         "Eurostat": "2027-03-08"
     },
     "notes": [
     ],
-    "to": "2027-03-02",
-    "from": "2026-12-22"
+    "to": "2027-03-03",
+    "from": "2026-12-23"
 }

@@ -346,6 +346,33 @@ DESCRIPTION:Source: Eurostat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:statistics-austria-gdp-with-components-austria-q4-2026@at-economy-dashboard
+DTSTAMP:20270303T080000Z
+DTSTART:20270303T080000Z
+DTEND:20270303T081500Z
+SUMMARY:GDP with components\, Austria (Q4 2026)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-hicp-and-cpi-flash-austria-feb-2027@at-economy-dashboard
+DTSTAMP:20270303T080000Z
+DTSTART:20270303T080000Z
+DTEND:20270303T081500Z
+SUMMARY:HICP and CPI flash\, Austria (Feb 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:statistics-austria-unemployment-rate-austria-jan-2027@at-economy-dashboard
+DTSTAMP:20270303T080000Z
+DTSTART:20270303T080000Z
+DTEND:20270303T081500Z
+SUMMARY:Unemployment rate\, Austria (Jan 2027)
+DESCRIPTION:Source: Statistics Austria
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eurostat-unemployment-eu-countries-jan-2027@at-economy-dashboard
 DTSTAMP:20270304T110000Z
 DTSTART:20270304T110000Z

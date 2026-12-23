@@ -1,5 +1,5 @@
 {
-    "today": "2026-12-22",
+    "today": "2026-12-23",
     "geo_names": {
         "EA21": "Euro area",
         "AT": "Austria",
@@ -110,7 +110,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -201,7 +201,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -292,7 +292,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -383,7 +383,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Real GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -449,7 +449,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Household consumption, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -501,7 +501,7 @@
             "unit": "EUR million, current prices",
             "title": "Household consumption, current prices",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -567,7 +567,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Government consumption, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -619,7 +619,7 @@
             "unit": "EUR million, current prices",
             "title": "Government consumption, current prices",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -685,7 +685,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Gross fixed capital formation, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -737,7 +737,7 @@
             "unit": "EUR million, current prices",
             "title": "Gross fixed capital formation, current prices",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -803,7 +803,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Exports of goods and services, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -855,7 +855,7 @@
             "unit": "EUR million, current prices",
             "title": "Exports of goods and services, current prices",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -921,7 +921,7 @@
             "unit": "EUR million, chain-linked volumes (2020)",
             "title": "Imports of goods and services, real",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -973,7 +973,7 @@
             "unit": "EUR million, current prices",
             "title": "Imports of goods and services, current prices",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1025,7 +1025,7 @@
             "unit": "EUR million, current prices",
             "title": "Nominal GDP",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -1285,7 +1285,7 @@
             "unit": "index, 2020 = 100",
             "title": "Unit labor costs",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_lp_ulc"
         },
         {
@@ -1337,7 +1337,7 @@
             "unit": "index, 2020 = 100",
             "title": "Unit labor costs",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_lp_ulc"
         },
         {
@@ -1389,7 +1389,7 @@
             "unit": "index, 2020 = 100",
             "title": "Unit labor costs",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_lp_ulc"
         },
         {
@@ -1441,7 +1441,7 @@
             "unit": "index, 2020 = 100",
             "title": "Unit labor costs",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_lp_ulc"
         },
         {
@@ -1826,7 +1826,7 @@
             "unit": "index, 2021 = 100",
             "title": "Construction output",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_copr_m"
         },
         {
@@ -1903,7 +1903,7 @@
             "unit": "index, 2021 = 100",
             "title": "Construction output",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_copr_m"
         },
         {
@@ -1980,7 +1980,7 @@
             "unit": "index, 2021 = 100",
             "title": "Construction output",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_copr_m"
         },
         {
@@ -2057,7 +2057,7 @@
             "unit": "index, 2021 = 100",
             "title": "Construction output",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_copr_m"
         },
         {
@@ -2134,7 +2134,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2211,7 +2211,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2288,7 +2288,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -2365,7 +2365,7 @@
             "unit": "index, 2021 = 100",
             "title": "Retail trade volume",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-22",
+            "dataset_updated": "2026-12-23",
             "source_ref": "sts_trtu_m"
         },
         {
@@ -3226,7 +3226,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -3267,7 +3267,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -3308,7 +3308,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -3349,7 +3349,7 @@
             "unit": "% of EU average",
             "title": "GDP per person relative to the EU",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "nama_10_pc"
         },
         {
@@ -3390,7 +3390,7 @@
             "unit": "% q/q",
             "title": "GDP growth",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "contrib(gdp_real.AT, gdp_cp.AT, gdp_cp.AT)"
         },
         {
@@ -3431,7 +3431,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Household consumption",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "contrib(consumption_real.AT, consumption_cp.AT, gdp_cp.AT)"
         },
         {
@@ -3472,7 +3472,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Government consumption",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "contrib(government_real.AT, government_cp.AT, gdp_cp.AT)"
         },
         {
@@ -3513,7 +3513,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Fixed investment",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "contrib(investment_real.AT, investment_cp.AT, gdp_cp.AT)"
         },
         {
@@ -3554,7 +3554,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Exports",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "contrib(exports_real.AT, exports_cp.AT, gdp_cp.AT)"
         },
         {
@@ -3595,7 +3595,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Imports",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "contrib(imports_real.AT, imports_cp.AT, gdp_cp.AT)"
         },
         {
@@ -3636,7 +3636,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Net exports",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "diff(gdp_contrib_x.AT, gdp_contrib_m.AT)"
         },
         {
@@ -3677,7 +3677,7 @@
             "unit": "pp of GDP growth, q/q",
             "title": "Inventories",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "residual(gdp_contrib_total.AT, gdp_contrib_hh.AT, gdp_contrib_gov.AT, gdp_contrib_inv.AT, gdp_contrib_nx.AT)"
         },
         {
@@ -6605,7 +6605,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -6657,7 +6657,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -6709,7 +6709,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -6761,7 +6761,7 @@
             "unit": "index, 2020 = 100",
             "title": "GDP deflator",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-18",
+            "dataset_updated": "2026-12-23",
             "source_ref": "namq_10_gdp"
         },
         {
@@ -11149,5 +11149,5 @@
             "source_ref": "prc_hicp_minr"
         }
     ],
-    "generated": "2026-12-22T17:42:50.305"
+    "generated": "2026-12-23T16:00:20.936"
 }
