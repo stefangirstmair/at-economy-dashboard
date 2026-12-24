@@ -2,19 +2,6 @@
     "events": [
         {
             "key": true,
-            "utc": "2026-12-23T08:00:00",
-            "flash": false,
-            "time": "09:00",
-            "concept": "nights",
-            "date": "2026-12-23",
-            "source": "Statistics Austria",
-            "period": "Nov 2026",
-            "section": "tourism",
-            "status": "",
-            "title": "Overnight stays, Austria"
-        },
-        {
-            "key": true,
             "utc": "2026-12-30T08:00:00",
             "flash": false,
             "time": "09:00",
@@ -576,11 +563,11 @@
     "errors": [
     ],
     "covered_to": {
-        "Statistics Austria": "2027-03-03",
+        "Statistics Austria": "2027-03-04",
         "Eurostat": "2027-03-08"
     },
     "notes": [
     ],
-    "to": "2027-03-03",
-    "from": "2026-12-23"
+    "to": "2027-03-04",
+    "from": "2026-12-24"
 }

@@ -4,15 +4,6 @@ PRODID:-//Austrian Economy Dashboard//Release calendar//EN
 CALSCALE:GREGORIAN
 X-WR-CALNAME:Austrian economy: data releases
 BEGIN:VEVENT
-UID:statistics-austria-overnight-stays-austria-nov-2026@at-economy-dashboard
-DTSTAMP:20261223T080000Z
-DTSTART:20261223T080000Z
-DTEND:20261223T081500Z
-SUMMARY:Overnight stays\, Austria (Nov 2026)
-DESCRIPTION:Source: Statistics Austria
-TRANSP:TRANSPARENT
-END:VEVENT
-BEGIN:VEVENT
 UID:statistics-austria-government-debt-austria-q3-2026@at-economy-dashboard
 DTSTAMP:20261230T080000Z
 DTSTART:20261230T080000Z
