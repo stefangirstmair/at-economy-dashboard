@@ -534,6 +534,19 @@
             "title": "Unemployment, EU countries"
         },
         {
+            "key": true,
+            "utc": "2027-03-05T08:00:00",
+            "flash": false,
+            "time": "09:00",
+            "concept": "retail_trade",
+            "date": "2027-03-05",
+            "source": "Statistics Austria",
+            "period": "Jan 2027",
+            "section": "growth",
+            "status": "",
+            "title": "Retail trade, Austria"
+        },
+        {
             "key": false,
             "utc": "2027-03-05T11:00:00",
             "flash": false,
@@ -563,11 +576,11 @@
     "errors": [
     ],
     "covered_to": {
-        "Statistics Austria": "2027-03-04",
+        "Statistics Austria": "2027-03-05",
         "Eurostat": "2027-03-08"
     },
     "notes": [
     ],
-    "to": "2027-03-04",
-    "from": "2026-12-24"
+    "to": "2027-03-05",
+    "from": "2026-12-25"
 }
