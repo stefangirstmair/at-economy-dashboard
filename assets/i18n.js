@@ -24,7 +24,8 @@ const lookup = (s, n) => {
   const x = L?.strings[s] ?? s;
   return typeof x === "object" ? x[plural.select(n ?? 0)] ?? x.other : x;
 };
-const fill = (s, vars) => s.replace(/\{(\w+)\}/g, (m, k) => vars[k] ?? m);
+// A value can end in an abbreviation ("31 d."): no second full stop after it
+const fill = (s, vars) => s.replace(/\{(\w+)\}(\.?)/g, (m, k, dot) => (k in vars ? `${vars[k]}${dot && String(vars[k]).endsWith(".") ? "" : dot}` : m));
 
 // Text with {placeholders}; a translation can have plural forms, chosen by vars.n
 export const t = (s, vars) => (vars ? fill(lookup(s, vars.n), vars) : lookup(s));
@@ -43,7 +44,7 @@ export function period(date, freq, form) {
   if (!L) return freq === "Q" ? `${y} Q${q}` : freq === "M" ? `${MONTHS_EN[m]} ${y}` : String(y);
   return fill(L.period[form ? `${freq}_${form}` : freq] ?? L.period[freq], { y, q, roman: ROMAN[q], ...names(m) });
 }
-const names = (m) => ({ mon: L.months.short[m], month: L.months.long[m], month_gen: L.months.gen?.[m], month_acc: L.months.acc?.[m] });
+const names = (m) => ({ mon: L.months.short[m], month: L.months.long[m], month_gen: L.months.gen?.[m] ?? "", month_acc: L.months.acc?.[m] ?? "" });
 // All forms at once, for t(): the English text uses {p}, a translation the case it needs
 export const periodVars = (date, freq) =>
   ({ p: period(date, freq), p_in: period(date, freq, "in"), p_since: period(date, freq, "since"), y: date.getUTCFullYear() });

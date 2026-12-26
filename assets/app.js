@@ -770,7 +770,7 @@ function drawScatter(node, c, xs, ys) {
     marks: [
       Plot.gridY({ stroke: css("--grid"), strokeOpacity: 1 }),
       Plot.gridX({ stroke: css("--grid"), strokeOpacity: 1 }),
-      Plot.axisY({ ticks: 5, tickSize: 0, label: t(c.y.label), labelAnchor: "top", labelArrow: false }),
+      Plot.axisY({ ticks: 5, tickSize: 0, tickFormat: (v) => format(".1f")(v), label: t(c.y.label), labelAnchor: "top", labelArrow: false }),
       Plot.axisX({ ticks: 6, tickSize: 4, tickFormat: (v) => format("~g")(v), stroke: css("--border"), label: t(c.x.label), labelArrow: false }),
       Plot.line(pts, { x: "x", y: "y", stroke: css("--scatter-old"), strokeWidth: 1.5 }),
       Plot.dot(pts.slice(0, -8), { x: "x", y: "y", r: 3, fill: css("--scatter-old") }),
