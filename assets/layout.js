@@ -82,6 +82,13 @@ export const SECTIONS = [
     charts: [
       { type: "lines", home: true, title: "Unemployment rate", concept: "unemp_rate" },
       {
+        type: "lines", title: "National and international unemployment rate", subtitle: "Austria, %",
+        series: [
+          { id: "unemp_rate_ams.AT", label: "National (AMS)" },
+          { id: "unemp_rate.AT",     label: "International (ILO)" },
+        ],
+      },
+      {
         type: "lines", home: true, title: "Collectively agreed wages", view: "yoy",
         series: [
           { id: "wages.AT",      label: "Nominal" },

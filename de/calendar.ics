@@ -22,6 +22,15 @@ DESCRIPTION:Quelle: Statistik Austria
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ams-via-oenb-registered-unemployment-ams-austria-dec-2026-de@at-economy-dashboard
+DTSTAMP:20270104T000000Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270105
+SUMMARY:Vorgemerkte Arbeitslose (AMS)\, Österreich (Dez. 2026)
+DESCRIPTION:Quelle: AMS (über OeNB)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:statistics-austria-unemployment-rate-austria-nov-2026-de@at-economy-dashboard
 DTSTAMP:20270105T080000Z
 DTSTART:20270105T080000Z
@@ -193,6 +202,15 @@ DESCRIPTION:Quelle: Eurostat
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT
+UID:ams-via-oenb-registered-unemployment-ams-austria-jan-2027-de@at-economy-dashboard
+DTSTAMP:20270201T000000Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270202
+SUMMARY:Vorgemerkte Arbeitslose (AMS)\, Österreich (Jän. 2027)
+DESCRIPTION:Quelle: AMS (über OeNB)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
 UID:eurostat-unemployment-eu-countries-dec-2026-de@at-economy-dashboard
 DTSTAMP:20270201T110000Z
 DTSTART:20270201T110000Z
@@ -316,6 +334,15 @@ DTSTART:20270225T110000Z
 DTEND:20270225T111500Z
 SUMMARY:Wirtschaftsstimmung und Konsumentenvertrauen (Feb. 2027)
 DESCRIPTION:Quelle: Eurostat
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ams-via-oenb-registered-unemployment-ams-austria-feb-2027-de@at-economy-dashboard
+DTSTAMP:20270301T000000Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270302
+SUMMARY:Vorgemerkte Arbeitslose (AMS)\, Österreich (Feb. 2027)
+DESCRIPTION:Quelle: AMS (über OeNB)
 TRANSP:TRANSPARENT
 END:VEVENT
 BEGIN:VEVENT

@@ -1553,89 +1553,6 @@
             "source_ref": "namq_10_lp_ulc"
         },
         {
-            "geo": "AT",
-            "last_date": "2026-10-01",
-            "first_date": "1996-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=AT&s_adj=SCA&indic_bt=PRD&unit=I21&lang=en&nace_r2=B-D",
-            "geo_name": "Austria",
-            "id": "industrial_production.AT",
-            "notes": "Mining, manufacturing and energy (NACE B-D). Monthly data are volatile; the 3-month average of y/y growth is the default view.",
-            "latest": {
-                "yoy_ma:3": {
-                    "change": 1.40491,
-                    "date": "2026-10-01",
-                    "value": 1.330013,
-                    "context": {
-                        "extreme": null,
-                        "begin": null,
-                        "avg10": 2.2,
-                        "high": null,
-                        "since": null
-                    }
-                },
-                "yoy": {
-                    "change": 0.188964,
-                    "date": "2026-10-01",
-                    "value": 2.040816,
-                    "context": {
-                        "extreme": null,
-                        "begin": null,
-                        "avg10": 2.2,
-                        "high": null,
-                        "since": null
-                    }
-                },
-                "level": {
-                    "change": 0.5,
-                    "date": "2026-10-01",
-                    "value": 105,
-                    "context": null
-                },
-                "index:2019": {
-                    "change": 0.5252,
-                    "date": "2026-10-01",
-                    "value": 110.2845,
-                    "context": null
-                }
-            },
-            "new_data_since": "2026-12-17",
-            "concept": "industrial_production",
-            "stale": false,
-            "group": "",
-            "freq": "M",
-            "last_period": "Oct 2026",
-            "views": [
-                {
-                    "label": "% change, y/y, 3-month average",
-                    "id": "yoy_ma:3",
-                    "unit": "%"
-                },
-                {
-                    "label": "% change, y/y",
-                    "id": "yoy",
-                    "unit": "%"
-                },
-                {
-                    "label": "Index, 2019 = 100",
-                    "id": "index:2019",
-                    "unit": "index"
-                },
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "index, 2021 = 100"
-                }
-            ],
-            "source": "eurostat",
-            "section": "growth",
-            "default_view": "yoy_ma:3",
-            "unit": "index, 2021 = 100",
-            "title": "Industrial production",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-12-17",
-            "source_ref": "sts_inpr_m"
-        },
-        {
             "geo": "EA21",
             "last_date": "2026-10-01",
             "first_date": "1991-01-01",
@@ -1888,70 +1805,25 @@
             "geo": "AT",
             "last_date": "2026-10-01",
             "first_date": "1996-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_m?geo=AT&s_adj=SCA&indic_bt=PRD&unit=I21&lang=en&nace_r2=F",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_inpr_m?geo=AT&s_adj=SCA&indic_bt=PRD&unit=I21&lang=en&nace_r2=B-D",
             "geo_name": "Austria",
-            "id": "construction.AT",
+            "id": "industrial_production_estat.AT",
             "notes": "",
             "latest": {
-                "yoy_ma:3": {
-                    "change": 0.575321,
-                    "date": "2026-10-01",
-                    "value": 3.625165,
-                    "context": {
-                        "extreme": null,
-                        "begin": null,
-                        "avg10": 2.5,
-                        "high": null,
-                        "since": null
-                    }
-                },
-                "yoy": {
-                    "change": 0.411269,
-                    "date": "2026-10-01",
-                    "value": 4.276986,
-                    "context": {
-                        "extreme": null,
-                        "begin": null,
-                        "avg10": 2.5,
-                        "high": null,
-                        "since": null
-                    }
-                },
                 "level": {
-                    "change": 0.3,
+                    "change": 0.5,
                     "date": "2026-10-01",
-                    "value": 102.4,
-                    "context": null
-                },
-                "index:2019": {
-                    "change": 0.3103,
-                    "date": "2026-10-01",
-                    "value": 105.931,
+                    "value": 105,
                     "context": null
                 }
             },
-            "new_data_since": "2026-12-21",
-            "concept": "construction",
+            "new_data_since": "2026-12-17",
+            "concept": "industrial_production_estat",
             "stale": false,
             "group": "",
             "freq": "M",
             "last_period": "Oct 2026",
             "views": [
-                {
-                    "label": "% change, y/y, 3-month average",
-                    "id": "yoy_ma:3",
-                    "unit": "%"
-                },
-                {
-                    "label": "% change, y/y",
-                    "id": "yoy",
-                    "unit": "%"
-                },
-                {
-                    "label": "Index, 2019 = 100",
-                    "id": "index:2019",
-                    "unit": "index"
-                },
                 {
                     "label": "Level",
                     "id": "level",
@@ -1960,12 +1832,50 @@
             ],
             "source": "eurostat",
             "section": "growth",
-            "default_view": "yoy_ma:3",
+            "default_view": "level",
             "unit": "index, 2021 = 100",
-            "title": "Construction output",
+            "title": "Industrial production (Eurostat)",
             "source_name": "Eurostat",
-            "dataset_updated": "2026-12-23",
-            "source_ref": "sts_copr_m"
+            "dataset_updated": "2026-12-17",
+            "source_ref": "sts_inpr_m"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-10-01",
+            "first_date": "2021-01-01",
+            "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_kjiprodindex2021_KJID2021_PI_1",
+            "geo_name": "Austria",
+            "id": "industrial_production_stat.AT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.5,
+                    "date": "2026-10-01",
+                    "value": 105,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-10",
+            "concept": "industrial_production_stat",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2021 = 100"
+                }
+            ],
+            "source": "stat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "index, 2021 = 100",
+            "title": "Industrial production (Statistics Austria)",
+            "source_name": "Statistics Austria",
+            "dataset_updated": "2026-12-10",
+            "source_ref": "OGD_kjiprodindex2021_KJID2021_PI_1"
         },
         {
             "geo": "EA21",
@@ -2215,6 +2125,82 @@
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-23",
             "source_ref": "sts_copr_m"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-10-01",
+            "first_date": "1996-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/sts_copr_m?geo=AT&s_adj=SCA&indic_bt=PRD&unit=I21&lang=en&nace_r2=F",
+            "geo_name": "Austria",
+            "id": "construction_estat.AT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.3,
+                    "date": "2026-10-01",
+                    "value": 102.4,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-23",
+            "concept": "construction_estat",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2021 = 100"
+                }
+            ],
+            "source": "eurostat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "index, 2021 = 100",
+            "title": "Construction output (Eurostat)",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-12-23",
+            "source_ref": "sts_copr_m"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-10-01",
+            "first_date": "2021-01-01",
+            "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_kjiprodindex2021_KJID2021_PI_1",
+            "geo_name": "Austria",
+            "id": "construction_stat.AT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.3,
+                    "date": "2026-10-01",
+                    "value": 102.4,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-10",
+            "concept": "construction_stat",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2021 = 100"
+                }
+            ],
+            "source": "stat",
+            "section": "growth",
+            "default_view": "level",
+            "unit": "index, 2021 = 100",
+            "title": "Construction output (Statistics Austria)",
+            "source_name": "Statistics Austria",
+            "dataset_updated": "2026-12-10",
+            "source_ref": "OGD_kjiprodindex2021_KJID2021_PI_1"
         },
         {
             "geo": "AT",
@@ -4184,6 +4170,172 @@
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-18",
             "source_ref": "ratio(gdp_real.IT, population.IT)"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-10-01",
+            "first_date": "1996-01-01",
+            "source_url": "",
+            "geo_name": "Austria",
+            "id": "industrial_production.AT",
+            "notes": "Mining, manufacturing and energy (NACE B-D). Monthly data are volatile; the 3-month average of y/y growth is the default view.",
+            "latest": {
+                "yoy_ma:3": {
+                    "change": 1.40491,
+                    "date": "2026-10-01",
+                    "value": 1.330013,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": 2.2,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "yoy": {
+                    "change": 0.188964,
+                    "date": "2026-10-01",
+                    "value": 2.040816,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": 2.2,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "level": {
+                    "change": 0.5,
+                    "date": "2026-10-01",
+                    "value": 105,
+                    "context": null
+                },
+                "index:2019": {
+                    "change": 0.5252,
+                    "date": "2026-10-01",
+                    "value": 110.2845,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-17",
+            "concept": "industrial_production",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "% change, y/y, 3-month average",
+                    "id": "yoy_ma:3",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2021 = 100"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "yoy_ma:3",
+            "unit": "index, 2021 = 100",
+            "title": "Industrial production",
+            "source_name": "Eurostat; Statistics Austria",
+            "dataset_updated": "2026-12-10",
+            "source_ref": "update(industrial_production_estat.AT, industrial_production_stat.AT)"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-10-01",
+            "first_date": "1996-01-01",
+            "source_url": "",
+            "geo_name": "Austria",
+            "id": "construction.AT",
+            "notes": "",
+            "latest": {
+                "yoy_ma:3": {
+                    "change": 0.575321,
+                    "date": "2026-10-01",
+                    "value": 3.625165,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": 2.5,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "yoy": {
+                    "change": 0.411269,
+                    "date": "2026-10-01",
+                    "value": 4.276986,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": 2.5,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "level": {
+                    "change": 0.3,
+                    "date": "2026-10-01",
+                    "value": 102.4,
+                    "context": null
+                },
+                "index:2019": {
+                    "change": 0.3103,
+                    "date": "2026-10-01",
+                    "value": 105.931,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-21",
+            "concept": "construction",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Oct 2026",
+            "views": [
+                {
+                    "label": "% change, y/y, 3-month average",
+                    "id": "yoy_ma:3",
+                    "unit": "%"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                },
+                {
+                    "label": "Index, 2019 = 100",
+                    "id": "index:2019",
+                    "unit": "index"
+                },
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "index, 2021 = 100"
+                }
+            ],
+            "source": "derived",
+            "section": "growth",
+            "default_view": "yoy_ma:3",
+            "unit": "index, 2021 = 100",
+            "title": "Construction output",
+            "source_name": "Eurostat; Statistics Austria",
+            "dataset_updated": "2026-12-10",
+            "source_ref": "update(construction_estat.AT, construction_stat.AT)"
         },
         {
             "geo": "AT",
@@ -7918,6 +8070,67 @@
         },
         {
             "geo": "AT",
+            "last_date": "2026-11-01",
+            "first_date": "1950-01-01",
+            "source_url": "https://www.oenb.at/isawebstat/stabfrage/createReport?lang=EN&report=7.17",
+            "geo_name": "Austria",
+            "id": "unemp_rate_ams.AT",
+            "notes": "People registered as unemployed with the Public Employment Service (AMS) as a share of employees and registered unemployed, at the end of the month. Not seasonally adjusted: it rises every winter, so compare it with the same month a year earlier. People in AMS training are not included.",
+            "latest": {
+                "yoy_diff": {
+                    "change": 0.1,
+                    "date": "2026-11-01",
+                    "value": 0.1,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": -0.2,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "level": {
+                    "change": 0.3,
+                    "date": "2026-11-01",
+                    "value": 7.6,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": 7.6,
+                        "high": null,
+                        "since": null
+                    }
+                }
+            },
+            "new_data_since": "",
+            "concept": "unemp_rate_ams",
+            "stale": false,
+            "group": "",
+            "freq": "M",
+            "last_period": "Nov 2026",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of employees and unemployed"
+                },
+                {
+                    "label": "Change on a year earlier",
+                    "id": "yoy_diff",
+                    "unit": "pp"
+                }
+            ],
+            "source": "oenb",
+            "section": "labour",
+            "default_view": "level",
+            "unit": "% of employees and unemployed",
+            "title": "Unemployment rate, national definition",
+            "source_name": "AMS (via OeNB)",
+            "dataset_updated": "2026-12-24",
+            "source_ref": "VDBAMALQNAT"
+        },
+        {
+            "geo": "AT",
             "last_date": "2026-10-01",
             "first_date": "1995-01-01",
             "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/une_rt_m?geo=AT&s_adj=SA&unit=PC_ACT&lang=en&sex=T&age=Y_LT25",
@@ -9545,67 +9758,6 @@
             "source_ref": "ratio(wages.AT, hicp.AT)"
         },
         {
-            "geo": "AT",
-            "last_date": "2026-04-01",
-            "first_date": "2000-01-01",
-            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=AT&sector=S13&unit=PC_GDP&lang=en&na_item=GD",
-            "geo_name": "Austria",
-            "id": "gov_debt.AT",
-            "notes": "Consolidated gross debt of general government at the end of the quarter, as a share of GDP over the past four quarters.",
-            "latest": {
-                "yoy_diff": {
-                    "change": 1.7,
-                    "date": "2026-04-01",
-                    "value": 2.4,
-                    "context": {
-                        "extreme": null,
-                        "begin": null,
-                        "avg10": -0.4,
-                        "high": null,
-                        "since": null
-                    }
-                },
-                "level": {
-                    "change": 0.9,
-                    "date": "2026-04-01",
-                    "value": 83.6,
-                    "context": {
-                        "extreme": "highest since 2021 Q3",
-                        "begin": null,
-                        "avg10": 79.8,
-                        "high": true,
-                        "since": "2021-07-01"
-                    }
-                }
-            },
-            "new_data_since": "2026-11-12",
-            "concept": "gov_debt",
-            "stale": false,
-            "group": "",
-            "freq": "Q",
-            "last_period": "2026 Q2",
-            "views": [
-                {
-                    "label": "Level",
-                    "id": "level",
-                    "unit": "% of GDP"
-                },
-                {
-                    "label": "Change on a year earlier",
-                    "id": "yoy_diff",
-                    "unit": "pp"
-                }
-            ],
-            "source": "eurostat",
-            "section": "public",
-            "default_view": "level",
-            "unit": "% of GDP",
-            "title": "Government debt",
-            "source_name": "Eurostat",
-            "dataset_updated": "2026-11-12",
-            "source_ref": "gov_10q_ggdebt"
-        },
-        {
             "geo": "EA21",
             "last_date": "2026-04-01",
             "first_date": "2000-01-01",
@@ -9787,6 +9939,143 @@
             "source_name": "Eurostat",
             "dataset_updated": "2026-11-12",
             "source_ref": "gov_10q_ggdebt"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10q_ggdebt?geo=AT&sector=S13&unit=PC_GDP&lang=en&na_item=GD",
+            "geo_name": "Austria",
+            "id": "gov_debt_estat.AT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.9,
+                    "date": "2026-04-01",
+                    "value": 83.6,
+                    "context": {
+                        "extreme": "highest since 2021 Q3",
+                        "begin": null,
+                        "avg10": 79.8,
+                        "high": true,
+                        "since": "2021-07-01"
+                    }
+                }
+            },
+            "new_data_since": "2026-11-12",
+            "concept": "gov_debt_estat",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "eurostat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt (Eurostat)",
+            "source_name": "Eurostat",
+            "dataset_updated": "2026-11-12",
+            "source_ref": "gov_10q_ggdebt"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_kons_brv_q_HVD_KONS_BRV_Q_1",
+            "geo_name": "Austria",
+            "id": "gov_debt_eur.AT",
+            "notes": "",
+            "latest": {
+                "yoy": {
+                    "change": 1.946501,
+                    "date": "2026-04-01",
+                    "value": 6.385121,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": 3.9,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "level": {
+                    "change": 7172.7,
+                    "date": "2026-04-01",
+                    "value": 438856.2,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-09-30",
+            "concept": "gov_debt_eur",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                },
+                {
+                    "label": "% change, y/y",
+                    "id": "yoy",
+                    "unit": "%"
+                }
+            ],
+            "source": "stat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "EUR million, current prices",
+            "title": "Government debt in euros",
+            "source_name": "Statistics Austria",
+            "dataset_updated": "2026-09-30",
+            "source_ref": "OGD_kons_brv_q_HVD_KONS_BRV_Q_1"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-07-01",
+            "first_date": "1995-01-01",
+            "source_url": "https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_vgr108_VGR_HA_vj_1",
+            "geo_name": "Austria",
+            "id": "gdp_cp_nsa.AT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": -26,
+                    "date": "2026-07-01",
+                    "value": 132309.4,
+                    "context": null
+                }
+            },
+            "new_data_since": "2026-12-03",
+            "concept": "gdp_cp_nsa",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q3",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "EUR million, current prices"
+                }
+            ],
+            "source": "stat",
+            "section": "public",
+            "default_view": "level",
+            "unit": "EUR million, current prices",
+            "title": "Nominal GDP, not seasonally adjusted",
+            "source_name": "Statistics Austria",
+            "dataset_updated": "2026-12-03",
+            "source_ref": "OGD_vgr108_VGR_HA_vj_1"
         },
         {
             "geo": "AT",
@@ -10163,6 +10452,111 @@
             "source_name": "Eurostat",
             "dataset_updated": "2026-12-11",
             "source_ref": "irt_lt_mcby_m"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "",
+            "geo_name": "Austria",
+            "id": "gov_debt_stat.AT",
+            "notes": "",
+            "latest": {
+                "level": {
+                    "change": 0.83457,
+                    "date": "2026-04-01",
+                    "value": 83.56893,
+                    "context": {
+                        "extreme": "highest since 2021 Q3",
+                        "begin": null,
+                        "avg10": 79.8,
+                        "high": true,
+                        "since": "2021-07-01"
+                    }
+                }
+            },
+            "new_data_since": "2026-09-30",
+            "concept": "gov_debt_stat",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                }
+            ],
+            "source": "derived",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt (Statistics Austria)",
+            "source_name": "Statistics Austria",
+            "dataset_updated": "2026-09-30",
+            "source_ref": "share4(gov_debt_eur.AT, gdp_cp_nsa.AT)"
+        },
+        {
+            "geo": "AT",
+            "last_date": "2026-04-01",
+            "first_date": "2000-01-01",
+            "source_url": "",
+            "geo_name": "Austria",
+            "id": "gov_debt.AT",
+            "notes": "Consolidated gross debt of general government at the end of the quarter, as a share of GDP over the past four quarters.",
+            "latest": {
+                "yoy_diff": {
+                    "change": 1.7,
+                    "date": "2026-04-01",
+                    "value": 2.4,
+                    "context": {
+                        "extreme": null,
+                        "begin": null,
+                        "avg10": -0.4,
+                        "high": null,
+                        "since": null
+                    }
+                },
+                "level": {
+                    "change": 0.9,
+                    "date": "2026-04-01",
+                    "value": 83.6,
+                    "context": {
+                        "extreme": "highest since 2021 Q3",
+                        "begin": null,
+                        "avg10": 79.8,
+                        "high": true,
+                        "since": "2021-07-01"
+                    }
+                }
+            },
+            "new_data_since": "2026-11-12",
+            "concept": "gov_debt",
+            "stale": false,
+            "group": "",
+            "freq": "Q",
+            "last_period": "2026 Q2",
+            "views": [
+                {
+                    "label": "Level",
+                    "id": "level",
+                    "unit": "% of GDP"
+                },
+                {
+                    "label": "Change on a year earlier",
+                    "id": "yoy_diff",
+                    "unit": "pp"
+                }
+            ],
+            "source": "derived",
+            "section": "public",
+            "default_view": "level",
+            "unit": "% of GDP",
+            "title": "Government debt",
+            "source_name": "Eurostat; Statistics Austria",
+            "dataset_updated": "2026-09-30",
+            "source_ref": "extend(gov_debt_estat.AT, gov_debt_stat.AT)"
         },
         {
             "geo": "AT",
@@ -11932,5 +12326,5 @@
             "source_ref": "prc_hicp_minr"
         }
     ],
-    "generated": "2026-12-26T18:31:25.316"
+    "generated": "2026-12-26T22:35:39.362"
 }

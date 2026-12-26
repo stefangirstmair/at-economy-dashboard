@@ -182,7 +182,7 @@ function newsCard() {
   }).catch(() => list.replaceChildren(el("li", {}, t("The summaries could not be loaded."))));
   return el("div", { class: "card" }, el("h3", {}, t("What's new")),
     el("p", { class: "subtitle" }, t("Key figures for Austria, newest first. Click a name to see the chart."), " ",
-      el("a", { href: `${HOME}feed.xml` }, t("Follow by RSS"))), list, more);
+      el("a", { href: pageUrl({ id: "follow", slug: "follow" }) }, t("Follow by email, RSS or calendar"))), list, more);
 }
 
 // ── "At a glance": each quarter's rank in the indicator's own history since 2005 ───────────────────────
@@ -284,9 +284,10 @@ function calendarCard() {
       nE ? " · " + t("{n} failed", { n: nE }) : "", " · ", nW > 1 ? t("{n} notes", { n: nW }) : nW ? t("{n} note", { n: nW }) : t("all current")),
     statusList());
   const card = el("div", { class: "card", id: "calendar" }, el("h3", {}, t("Coming up")),
-    el("p", { class: "subtitle" }, tx("Scheduled data releases, Vienna time. From the official calendars of {a} and {b}.", {
+    el("p", { class: "subtitle" }, tx("Scheduled data releases, Vienna time. From the official calendars of {a}, {b} and {c}.", {
         a: el("a", { href: localUrl("https://www.statistik.at/en/medien/release-calendar"), target: "_blank", rel: "noopener" }, t("Statistics Austria")),
-        b: el("a", { href: localUrl("https://ec.europa.eu/eurostat/news/release-calendar"), target: "_blank", rel: "noopener" }, t("Eurostat")) }), " ",
+        b: el("a", { href: localUrl("https://ec.europa.eu/eurostat/news/release-calendar"), target: "_blank", rel: "noopener" }, t("Eurostat")),
+        c: el("a", { href: localUrl(SOURCE_HOME["AMS (via OeNB)"]), target: "_blank", rel: "noopener" }, t("AMS (via OeNB)")) }), " ",
       el("a", { href: `${HOME}calendar.ics`.replace(/^https?:/, "webcal:"), title: t("Subscribe in your calendar app: new and moved dates appear by themselves") }, t("Add to your calendar"))),
     list, status);
   fetch(`${ROOT}data/calendar.json`, { cache: "no-cache" }).then((r) => r.json()).then((d) => {
@@ -564,11 +565,12 @@ function buildCard(c) {
 }
 
 // ── sources ──────────────────────────────────────────────────────────────────
-const SOURCE_HOME = { ECB: "https://data.ecb.europa.eu/", Eurostat: "https://ec.europa.eu/eurostat", "Statistics Austria": "https://www.statistik.at/en/" };
+const SOURCE_HOME = { ECB: "https://data.ecb.europa.eu/", Eurostat: "https://ec.europa.eu/eurostat", "Statistics Austria": "https://www.statistik.at/en/",
+  "AMS (via OeNB)": "https://www.oenb.at/isawebstat/stabfrage/createReport?lang=EN&report=7.17" };
 const sourceLink = (n) => SOURCE_HOME[n] ? el("a", { href: localUrl(SOURCE_HOME[n]), target: "_blank", rel: "noopener" }, t(n)) : t(n);
 function datasetUrl(m) {
   if (m.source === "eurostat") return `https://ec.europa.eu/eurostat/databrowser/view/${m.source_ref}/default/table?lang=${L?.lang.eurostat ?? "en"}`;
-  if (m.source === "stat" || m.source === "ecb") return localUrl(m.source_url);
+  if (m.source === "stat" || m.source === "ecb" || m.source === "oenb") return localUrl(m.source_url);
   return null;
 }
 // {n: source name, ref: dataset code or null, url}; a derived series ("op(a.AT, b.AT)") lists its inputs' sources
@@ -917,7 +919,22 @@ function setupLanguageLink() {
   }
 }
 
+// Page "Follow" (follow/, src/sitegen.jl): static text without charts; add the copy buttons
+async function followPage() {
+  setupLanguageLink();
+  await loadLang(ROOT).catch(() => {});
+  setupTheme();
+  for (const row of document.querySelectorAll(".copy-row")) {
+    const btn = el("button", { type: "button", onclick: async () => {
+      try { await navigator.clipboard.writeText(row.querySelector("code").textContent); btn.textContent = t("Copied"); setTimeout(() => { btn.textContent = t("Copy"); }, 1500); }
+      catch { getSelection().selectAllChildren(row.querySelector("code")); }
+    } }, t("Copy"));
+    row.append(btn);
+  }
+}
+
 async function main() {
+  if (PAGE === "follow") return followPage();
   const root = document.getElementById("content");
   setupLanguageLink();
   try {

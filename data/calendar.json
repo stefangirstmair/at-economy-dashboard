@@ -28,6 +28,20 @@
         },
         {
             "key": true,
+            "utc": "2027-01-04T00:00:00",
+            "flash": false,
+            "time": "",
+            "concept": "unemp_rate_ams",
+            "date": "2027-01-04",
+            "allday": true,
+            "source": "AMS (via OeNB)",
+            "period": "Dec 2026",
+            "section": "labour",
+            "status": "",
+            "title": "Registered unemployment (AMS), Austria"
+        },
+        {
+            "key": true,
             "utc": "2027-01-05T08:00:00",
             "flash": false,
             "time": "09:00",
@@ -274,6 +288,20 @@
             "title": "GDP preliminary flash, euro area"
         },
         {
+            "key": true,
+            "utc": "2027-02-01T00:00:00",
+            "flash": false,
+            "time": "",
+            "concept": "unemp_rate_ams",
+            "date": "2027-02-01",
+            "allday": true,
+            "source": "AMS (via OeNB)",
+            "period": "Jan 2027",
+            "section": "labour",
+            "status": "",
+            "title": "Registered unemployment (AMS), Austria"
+        },
+        {
             "key": false,
             "utc": "2027-02-01T11:00:00",
             "flash": false,
@@ -457,6 +485,20 @@
         },
         {
             "key": true,
+            "utc": "2027-03-01T00:00:00",
+            "flash": false,
+            "time": "",
+            "concept": "unemp_rate_ams",
+            "date": "2027-03-01",
+            "allday": true,
+            "source": "AMS (via OeNB)",
+            "period": "Feb 2027",
+            "section": "labour",
+            "status": "",
+            "title": "Registered unemployment (AMS), Austria"
+        },
+        {
+            "key": true,
             "utc": "2027-03-02T08:00:00",
             "flash": true,
             "time": "09:00",
@@ -577,7 +619,8 @@
     ],
     "covered_to": {
         "Statistics Austria": "2027-03-06",
-        "Eurostat": "2027-03-08"
+        "Eurostat": "2027-03-08",
+        "AMS (via OeNB)": "2028-01-03"
     },
     "notes": [
     ],
