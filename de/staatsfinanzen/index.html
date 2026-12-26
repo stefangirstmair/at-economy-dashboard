@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Staatsverschuldung Österreich: Schuldenquote, Defizit, Renditen</title>
+  <meta name="description" content="Österreichs Staatsverschuldung und Budgetsaldo in Prozent des BIP, Renditen zehnjähriger Staatsanleihen und Renditeabstand zu Deutschland im Vergleich." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/at-economy-dashboard/public-finances/" />
+  <link rel="alternate" hreflang="de" href="https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/at-economy-dashboard/public-finances/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-de.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Wirtschafts-Dashboard Österreich" />
+  <meta property="og:title" content="Staatsverschuldung Österreich: Schuldenquote, Defizit, Renditen" />
+  <meta property="og:description" content="Österreichs Staatsverschuldung und Budgetsaldo in Prozent des BIP, Renditen zehnjähriger Staatsanleihen und Renditeabstand zu Deutschland im Vergleich." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_AT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/at-economy-dashboard/og-image-de.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wirtschafts-Dashboard Österreich: Inflation in Österreich, Deutschland und im Euroraum" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"de","name":"Staatsverschuldung Österreich: Schuldenquote, Defizit, Renditen","isPartOf":{"name":"Wirtschafts-Dashboard Österreich","@type":"WebSite","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-11","@type":"WebPage","description":"Österreichs Staatsverschuldung und Budgetsaldo in Prozent des BIP, Renditen zehnjähriger Staatsanleihen und Renditeabstand zu Deutschland im Vergleich.","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/"},{"itemListElement":[{"name":"Wirtschafts-Dashboard Österreich","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/","position":1,"@type":"ListItem"},{"name":"Staatsfinanzen","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Wirtschafts-Dashboard Österreich: neue Zahlen" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="public">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Österreichs Staatsfinanzen</h1>
+        <p class="lede">Staatsverschuldung, Budgetsaldo und was der Staat für neue Schulden zahlt. Teil des <a href="../">Wirtschafts-Dashboards Österreich</a>.
+          <br />Ein persönliches Projekt von <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>.</p>
+        <p id="updated">Wird geladen …</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../public-finances/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Dunkle Ansicht</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Bereiche">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Überblick</a></li>
+        <li><a href="../konjunktur/">Konjunktur</a></li>
+        <li><a href="../arbeitsmarkt/">Arbeitsmarkt</a></li>
+        <li><a href="../inflation/">Inflation</a></li>
+        <li><a href="../tourismus/">Tourismus</a></li>
+        <li><a href="../wohnen/">Wohnen</a></li>
+        <li><a href="../staatsfinanzen/" class="active" aria-current="page">Staatsfinanzen</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Aktuelle Zahlen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl</th><th>Zeitraum</th><th class="num">Österreich</th><th class="num">Vorperiode</th><th class="num">Euroraum</th><th>Zum Vergleich</th></tr></thead><tbody>
+<tr><td>Staatsverschuldung <small>(in % des BIP)</small></td><td>Q2 2026</td><td class="num main">83,6 %</td><td class="num">82,7 %</td><td class="num">88,8 %</td><td class="ctx">Höchster Wert seit dem 3. Quartal 2021</td></tr>
+<tr><td>Staatsverschuldung <small>(Veränderung zum Vorjahr)</small></td><td>Q2 2026</td><td class="num main">2,4</td><td class="num">0,7</td><td class="num">1,5</td><td class="ctx">Zehnjahresdurchschnitt −0,4</td></tr>
+<tr><td>Budgetsaldo <small>(Durchschnitt der letzten vier Quartale)</small></td><td>Q2 2026</td><td class="num main">−3,6 %</td><td class="num">−3,8 %</td><td class="num">−3,2 %</td><td class="ctx">Höchster Wert seit dem 2. Quartal 2024</td></tr>
+<tr><td>Rendite zehnjähriger Staatsanleihen <small>(in % pro Jahr)</small></td><td>Nov. 2026</td><td class="num main">3,6 %</td><td class="num">3,7 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 1,5 %</td></tr>
+<tr><td>Renditeabstand zu Deutschland <small>(Prozentpunkte)</small></td><td>Nov. 2026</td><td class="num main">0,3</td><td class="num">0,3</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 0,4</td></tr>
+</tbody></table></div>
+      <p>Euroraum: nur wenn bereits ein Wert für denselben Zeitraum vorliegt.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>Für die Grafiken ist JavaScript erforderlich. Die aktuellen Zahlen und die Erläuterungen sind auch ohne lesbar.</p></noscript>
+    <p class="loading">Daten werden geladen …</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>So lesen Sie die Zahlen</h2>
+      <p>Die Staatsverschuldung umfasst alle Schulden von Bund, Ländern, Gemeinden und Sozialversicherung. Vermögen wird nicht abgezogen. Angegeben wird sie in Prozent des BIP, weil eine größere Volkswirtschaft auch mehr Schulden tragen kann. Die Schuldenquote kann daher sinken, obwohl die Schulden in Euro steigen, solange die Wirtschaft rascher wächst. Der Referenzwert der EU, eines der Maastricht-Kriterien, liegt bei 60 % des BIP.</p>
+      <p>Der Budgetsaldo ist die Differenz zwischen Einnahmen und Ausgaben des Staates. Ein negativer Wert ist ein Defizit, das durch neue Schulden oder aus Rücklagen gedeckt werden muss. Einzelne Quartale schwanken stark, je nachdem, wann Steuern eingehen und Zahlungen fällig sind. Die Grafik zeigt daher zunächst den Durchschnitt der letzten vier Quartale. Der EU-Referenzwert für das Defizit beträgt 3 % des BIP pro Jahr. Liegt ein Land darüber, kann die EU ein Defizitverfahren einleiten.</p>
+      <p>Der Schuldenstand kann sich auch unabhängig vom Budgetsaldo verändern. Oft nimmt der Staat schon vor einer großen Tilgung Geld auf und hält es eine Zeit lang als Reserve. Das erhöht die Verschuldung für einige Quartale.</p>
+      <p>Die Rendite zehnjähriger Staatsanleihen ist der Zinssatz, den Anleger dafür verlangen, dass sie dem Staat für zehn Jahre Geld leihen. Sie bewegt sich mit dem Zinsniveau im gesamten Euroraum. Mehr über Österreich selbst verrät der Renditeabstand zu Deutschland. Ein größerer Abstand bedeutet, dass Anleger einen höheren Aufschlag fordern, etwa weil sie ein höheres Risiko sehen oder weil sich die Anleihen schwerer handeln lassen.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Quellen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl (Österreich)</th><th>Quelle</th><th>Datensatz</th></tr></thead><tbody>
+<tr><td>Staatsverschuldung</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggdebt/default/table?lang=de" rel="noopener">gov_10q_ggdebt</a></td></tr>
+<tr><td>Budgetsaldo</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/gov_10q_ggnfa/default/table?lang=de" rel="noopener">gov_10q_ggnfa</a></td></tr>
+<tr><td>Rendite zehnjähriger Staatsanleihen</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/irt_lt_mcby_m/default/table?lang=de" rel="noopener">irt_lt_mcby_m</a></td></tr>
+<tr><td>Renditeabstand zu Deutschland</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+</tbody></table></div>
+      <p>Jede Grafik lässt sich als Tabelle anzeigen oder als CSV-Datei herunterladen. Zu den Originaldaten:
+        <a href="https://ec.europa.eu/eurostat/de/">Eurostat</a> und
+        <a href="https://www.statistik.at/">Statistik Austria</a>.
+        Nächste Termine: <a href="../#calendar">Veröffentlichungskalender</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Quellen: <a href="https://ec.europa.eu/eurostat/de/" rel="noopener">Eurostat</a>, <a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a> und <a href="https://data.ecb.europa.eu/" rel="noopener">EZB</a>. Die Wachstumsraten werden aus den veröffentlichten Niveaus berechnet und mit jenen von Eurostat abgeglichen.</p>
+      <p>Zusammenstellung, Berechnungen und Grafiken stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. Quellenangabe: &bdquo;Stefan Girstmair, Wirtschafts-Dashboard Österreich&ldquo;. Für die zugrunde liegenden Statistiken gelten weiterhin die Nutzungsbedingungen der EZB, von <a href="https://ec.europa.eu/eurostat/de/help/copyright-notice" rel="noopener">Eurostat</a> und von Statistik Austria, die eine Nennung der Quelle verlangen. Für die hier berechneten Werte sind diese Institutionen nicht verantwortlich.</p>
+      <p>Ein persönliches Projekt von Stefan Girstmair, in der Freizeit entstanden und täglich automatisch aktualisiert. Es ist
+        keine offizielle Veröffentlichung der litauischen Zentralbank (Lietuvos bankas) oder einer anderen Institution und wird von
+        keiner solchen unterstützt. Ansichten und etwaige Fehler sind meine eigenen. Offizielle Analysen und Prognosen bieten die
+        <a href="https://www.oenb.at/" rel="noopener">Oesterreichische Nationalbank</a> und das <a href="https://www.wifo.ac.at/" rel="noopener">WIFO</a>.
+        Von mir gibt es auch ein <a href="https://stefangirstmair.github.io/lt-economy-dashboard/">Dashboard zur Wirtschaft Litauens</a> (auf Englisch).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">Website</a> (auf Englisch)</p>
+    </div>
+  </footer>
+</body>
+</html>

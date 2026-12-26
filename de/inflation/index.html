@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inflation in Österreich aktuell: HVPI, Kerninflation, Vergleich</title>
+  <meta name="description" content="Inflationsrate in Österreich (HVPI), Kerninflation, Preistreiber, Abstand zum Euroraum und zu Deutschland, Preisniveau im EU-Vergleich und Inflationsrechner." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/at-economy-dashboard/inflation/" />
+  <link rel="alternate" hreflang="de" href="https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/at-economy-dashboard/inflation/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-de.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Wirtschafts-Dashboard Österreich" />
+  <meta property="og:title" content="Inflation in Österreich aktuell: HVPI, Kerninflation, Vergleich" />
+  <meta property="og:description" content="Inflationsrate in Österreich (HVPI), Kerninflation, Preistreiber, Abstand zum Euroraum und zu Deutschland, Preisniveau im EU-Vergleich und Inflationsrechner." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_AT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/at-economy-dashboard/og-image-de.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wirtschafts-Dashboard Österreich: Inflation in Österreich, Deutschland und im Euroraum" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"de","name":"Inflation in Österreich aktuell: HVPI, Kerninflation, Vergleich","isPartOf":{"name":"Wirtschafts-Dashboard Österreich","@type":"WebSite","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-18","@type":"WebPage","description":"Inflationsrate in Österreich (HVPI), Kerninflation, Preistreiber, Abstand zum Euroraum und zu Deutschland, Preisniveau im EU-Vergleich und Inflationsrechner.","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/"},{"itemListElement":[{"name":"Wirtschafts-Dashboard Österreich","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/","position":1,"@type":"ListItem"},{"name":"Inflation","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Wirtschafts-Dashboard Österreich: neue Zahlen" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="inflation">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Inflation in Österreich</h1>
+        <p class="lede">Verbraucherpreise, ihre Treiber und der Abstand zum Euroraum und zu Deutschland. Teil des <a href="../">Wirtschafts-Dashboards Österreich</a>.
+          <br />Ein persönliches Projekt von <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>.</p>
+        <p id="updated">Wird geladen …</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../inflation/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Dunkle Ansicht</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Bereiche">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Überblick</a></li>
+        <li><a href="../konjunktur/">Konjunktur</a></li>
+        <li><a href="../arbeitsmarkt/">Arbeitsmarkt</a></li>
+        <li><a href="../inflation/" class="active" aria-current="page">Inflation</a></li>
+        <li><a href="../tourismus/">Tourismus</a></li>
+        <li><a href="../wohnen/">Wohnen</a></li>
+        <li><a href="../staatsfinanzen/">Staatsfinanzen</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Aktuelle Zahlen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl</th><th>Zeitraum</th><th class="num">Österreich</th><th class="num">Vorperiode</th><th class="num">Euroraum</th><th>Zum Vergleich</th></tr></thead><tbody>
+<tr><td>Inflation (HVPI) <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">3,0 %</td><td class="num">3,5 %</td><td class="num">3,7 %</td><td class="ctx">Zehnjahresdurchschnitt 3,6 %</td></tr>
+<tr><td>Inflation (HVPI) <small>(Veränderung zum Vormonat in %)</small></td><td>Nov. 2026</td><td class="num main">−0,2 %</td><td class="num">0,3 %</td><td class="num">−0,6 %</td><td class="ctx">Zehnjahresdurchschnitt 0,3 %</td></tr>
+<tr><td>Kerninflation (ohne Energie, Nahrungsmittel, Alkohol und Tabak) <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">2,9 %</td><td class="num">2,9 %</td><td class="num">2,4 %</td><td class="ctx">Zehnjahresdurchschnitt 3,2 %</td></tr>
+<tr><td>Dienstleistungen <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">4,3 %</td><td class="num">4,4 %</td><td class="num">3,1 %</td><td class="ctx">Zehnjahresdurchschnitt 3,9 %</td></tr>
+<tr><td>Industriegüter ohne Energie <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">0,5 %</td><td class="num">0,4 %</td><td class="num">1,1 %</td><td class="ctx">Zehnjahresdurchschnitt 2,1 %</td></tr>
+<tr><td>Nahrungsmittel, Alkohol und Tabak <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">−0,9 %</td><td class="num">−0,2 %</td><td class="num">1,6 %</td><td class="ctx">Niedrigster Wert seit Februar 2010</td></tr>
+<tr><td>Energie <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">12,0 %</td><td class="num">16,4 %</td><td class="num">17,9 %</td><td class="ctx">Zehnjahresdurchschnitt 7,1 %</td></tr>
+<tr><td>Inflationsdifferenz zum Euroraum <small>(Prozentpunkte)</small></td><td>Nov. 2026</td><td class="num main">−0,7</td><td class="num">−0,5</td><td class="num">–</td><td class="ctx">Niedrigster Wert seit März 2022</td></tr>
+<tr><td>Inflationsdifferenz zu Deutschland <small>(Prozentpunkte)</small></td><td>Nov. 2026</td><td class="num main">0,3</td><td class="num">0,6</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 0,5</td></tr>
+<tr><td>Preisniveau im EU-Vergleich <small>(in % des EU-Durchschnitts)</small></td><td>2025</td><td class="num main">119,3 %</td><td class="num">119,1 %</td><td class="num">103,6 %</td><td class="ctx">Höchster Wert seit 1995</td></tr>
+<tr><td>BIP-Deflator <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">2,4 %</td><td class="num">2,1 %</td><td class="num">3,0 %</td><td class="ctx">Zehnjahresdurchschnitt 3,0 %</td></tr>
+</tbody></table></div>
+      <p>Euroraum: nur wenn bereits ein Wert für denselben Zeitraum vorliegt.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>Für die Grafiken ist JavaScript erforderlich. Die aktuellen Zahlen und die Erläuterungen sind auch ohne lesbar.</p></noscript>
+    <p class="loading">Daten werden geladen …</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>So lesen Sie die Zahlen</h2>
+      <p>Die Inflationsrate gibt an, wie stark die Verbraucherpreise gestiegen sind. Diese Seite verwendet den Harmonisierten Verbraucherpreisindex (HVPI). Er wird in allen EU-Ländern nach denselben Regeln berechnet, sodass sich Österreich direkt mit Deutschland, Italien und dem Euroraum vergleichen lässt. Der nationale Verbraucherpreisindex (VPI), der in österreichischen Medien meist genannt wird, kann um einige Zehntelprozentpunkte abweichen. Das liegt vor allem daran, dass im HVPI auch die Ausgaben ausländischer Gäste enthalten sind und Restaurants und Hotels daher stärker ins Gewicht fallen.</p>
+      <p>Wie viel Dienstleistungen, Industriegüter, Nahrungsmittel und Energie zur Inflation beitragen, zeigt die Grafik mit den Inflationsbeiträgen. Der Beitrag ist umso größer, je stärker die Preise steigen und je mehr die Haushalte für diesen Bereich ausgeben. Die Kerninflation klammert Energie, Nahrungsmittel, Alkohol und Tabak aus, deren Preise oft aus Gründen schwanken, die außerhalb des Landes liegen. Sie lässt den zugrunde liegenden Trend besser erkennen.</p>
+      <p>Die Inflationsdifferenz ist der Abstand zwischen der Inflationsrate in Österreich und jener im Euroraum oder in Deutschland. In einer Währungsunion gibt es keinen Wechselkurs, der solche Unterschiede ausgleichen könnte. Steigen die Preise über längere Zeit rascher als anderswo, wird das Land im Vergleich zu seinen Handelspartnern teurer. Wo Österreich gemessen am EU-Durchschnitt steht, zeigt die Grafik zum Preisniveau.</p>
+      <p>Der BIP-Deflator ist breiter angelegt. Er erfasst die Preise aller in Österreich erzeugten Waren und Dienstleistungen, auch jene von Exporten und Investitionsgütern. Die Preise von Importen sind nicht enthalten.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Quellen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl (Österreich)</th><th>Quelle</th><th>Datensatz</th></tr></thead><tbody>
+<tr><td>Inflation (HVPI)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=de" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Kerninflation (ohne Energie, Nahrungsmittel, Alkohol und Tabak)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=de" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Dienstleistungen</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=de" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Industriegüter ohne Energie</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=de" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Nahrungsmittel, Alkohol und Tabak</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=de" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Energie</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_hicp_minr/default/table?lang=de" rel="noopener">prc_hicp_minr</a></td></tr>
+<tr><td>Inflationsbeiträge nach Komponenten</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>Inflationsdifferenz zum Euroraum</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>Preisniveau im EU-Vergleich</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/prc_ppp_ind_1/default/table?lang=de" rel="noopener">prc_ppp_ind_1</a></td></tr>
+<tr><td>BIP-Deflator</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=de" rel="noopener">namq_10_gdp</a></td></tr>
+</tbody></table></div>
+      <p>Jede Grafik lässt sich als Tabelle anzeigen oder als CSV-Datei herunterladen. Zu den Originaldaten:
+        <a href="https://ec.europa.eu/eurostat/de/">Eurostat</a> und
+        <a href="https://www.statistik.at/">Statistik Austria</a>.
+        Nächste Termine: <a href="../#calendar">Veröffentlichungskalender</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Quellen: <a href="https://ec.europa.eu/eurostat/de/" rel="noopener">Eurostat</a>, <a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a> und <a href="https://data.ecb.europa.eu/" rel="noopener">EZB</a>. Die Wachstumsraten werden aus den veröffentlichten Niveaus berechnet und mit jenen von Eurostat abgeglichen.</p>
+      <p>Zusammenstellung, Berechnungen und Grafiken stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. Quellenangabe: &bdquo;Stefan Girstmair, Wirtschafts-Dashboard Österreich&ldquo;. Für die zugrunde liegenden Statistiken gelten weiterhin die Nutzungsbedingungen der EZB, von <a href="https://ec.europa.eu/eurostat/de/help/copyright-notice" rel="noopener">Eurostat</a> und von Statistik Austria, die eine Nennung der Quelle verlangen. Für die hier berechneten Werte sind diese Institutionen nicht verantwortlich.</p>
+      <p>Ein persönliches Projekt von Stefan Girstmair, in der Freizeit entstanden und täglich automatisch aktualisiert. Es ist
+        keine offizielle Veröffentlichung der litauischen Zentralbank (Lietuvos bankas) oder einer anderen Institution und wird von
+        keiner solchen unterstützt. Ansichten und etwaige Fehler sind meine eigenen. Offizielle Analysen und Prognosen bieten die
+        <a href="https://www.oenb.at/" rel="noopener">Oesterreichische Nationalbank</a> und das <a href="https://www.wifo.ac.at/" rel="noopener">WIFO</a>.
+        Von mir gibt es auch ein <a href="https://stefangirstmair.github.io/lt-economy-dashboard/">Dashboard zur Wirtschaft Litauens</a> (auf Englisch).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">Website</a> (auf Englisch)</p>
+    </div>
+  </footer>
+</body>
+</html>

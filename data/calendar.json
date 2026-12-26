@@ -576,11 +576,11 @@
     "errors": [
     ],
     "covered_to": {
-        "Statistics Austria": "2027-03-05",
+        "Statistics Austria": "2027-03-06",
         "Eurostat": "2027-03-08"
     },
     "notes": [
     ],
-    "to": "2027-03-05",
-    "from": "2026-12-25"
+    "to": "2027-03-06",
+    "from": "2026-12-26"
 }

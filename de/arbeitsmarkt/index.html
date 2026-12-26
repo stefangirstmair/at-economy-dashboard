@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arbeitsmarkt Österreich: Arbeitslosenquote, offene Stellen, Löhne</title>
+  <meta name="description" content="Arbeitslosenquote, Beschäftigung, offene Stellen, Kollektivvertragslöhne und Arbeitskosten in Österreich im Vergleich mit Deutschland, Italien und dem Euroraum." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/at-economy-dashboard/labor-market/" />
+  <link rel="alternate" hreflang="de" href="https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/at-economy-dashboard/labor-market/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-de.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Wirtschafts-Dashboard Österreich" />
+  <meta property="og:title" content="Arbeitsmarkt Österreich: Arbeitslosenquote, offene Stellen, Löhne" />
+  <meta property="og:description" content="Arbeitslosenquote, Beschäftigung, offene Stellen, Kollektivvertragslöhne und Arbeitskosten in Österreich im Vergleich mit Deutschland, Italien und dem Euroraum." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_AT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/at-economy-dashboard/og-image-de.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wirtschafts-Dashboard Österreich: Inflation in Österreich, Deutschland und im Euroraum" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"de","name":"Arbeitsmarkt Österreich: Arbeitslosenquote, offene Stellen, Löhne","isPartOf":{"name":"Wirtschafts-Dashboard Österreich","@type":"WebSite","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-18","@type":"WebPage","description":"Arbeitslosenquote, Beschäftigung, offene Stellen, Kollektivvertragslöhne und Arbeitskosten in Österreich im Vergleich mit Deutschland, Italien und dem Euroraum.","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/"},{"itemListElement":[{"name":"Wirtschafts-Dashboard Österreich","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/","position":1,"@type":"ListItem"},{"name":"Arbeitsmarkt","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Wirtschafts-Dashboard Österreich: neue Zahlen" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="labour">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Arbeitsmarkt in Österreich</h1>
+        <p class="lede">Arbeitslosigkeit, Beschäftigung, offene Stellen, Kollektivvertragslöhne und Arbeitskosten. Teil des <a href="../">Wirtschafts-Dashboards Österreich</a>.
+          <br />Ein persönliches Projekt von <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>.</p>
+        <p id="updated">Wird geladen …</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../labor-market/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Dunkle Ansicht</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Bereiche">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Überblick</a></li>
+        <li><a href="../konjunktur/">Konjunktur</a></li>
+        <li><a href="../arbeitsmarkt/" class="active" aria-current="page">Arbeitsmarkt</a></li>
+        <li><a href="../inflation/">Inflation</a></li>
+        <li><a href="../tourismus/">Tourismus</a></li>
+        <li><a href="../wohnen/">Wohnen</a></li>
+        <li><a href="../staatsfinanzen/">Staatsfinanzen</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Aktuelle Zahlen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl</th><th>Zeitraum</th><th class="num">Österreich</th><th class="num">Vorperiode</th><th class="num">Euroraum</th><th>Zum Vergleich</th></tr></thead><tbody>
+<tr><td>Arbeitslosenquote <small>(in % der Erwerbspersonen)</small></td><td>Okt. 2026</td><td class="num main">6,6 %</td><td class="num">6,4 %</td><td class="num">6,6 %</td><td class="ctx">Zehnjahresdurchschnitt 5,5 %</td></tr>
+<tr><td>Jugendarbeitslosenquote (unter 25 Jahre) <small>(in % der Erwerbspersonen unter 25 Jahren)</small></td><td>Okt. 2026</td><td class="num main">13,2 %</td><td class="num">13,3 %</td><td class="num">15,7 %</td><td class="ctx">Zehnjahresdurchschnitt 10,5 %</td></tr>
+<tr><td>Erwerbstätigenquote (20 bis 64 Jahre) <small>(in % der Bevölkerung von 20 bis 64 Jahren)</small></td><td>Q3 2026</td><td class="num main">77,3 %</td><td class="num">77,6 %</td><td class="num">75,9 %</td><td class="ctx">Zehnjahresdurchschnitt 76,5 %</td></tr>
+<tr><td>Erwerbstätige (VGR) <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">−0,4 %</td><td class="num">−0,2 %</td><td class="num">0,4 %</td><td class="ctx">Niedrigster Wert seit dem 1. Quartal 2021</td></tr>
+<tr><td>Offene-Stellen-Quote <small>(in % aller Stellen)</small></td><td>Q3 2026</td><td class="num main">2,8 %</td><td class="num">2,8 %</td><td class="num">2,1 %</td><td class="ctx">Zehnjahresdurchschnitt 3,6 %</td></tr>
+<tr><td>Kollektivvertragslöhne <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">2,7 %</td><td class="num">2,8 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 3,6 %</td></tr>
+<tr><td>Reale Kollektivvertragslöhne <small>(Veränderung zum Vorjahr in %)</small></td><td>Nov. 2026</td><td class="num main">−0,3 %</td><td class="num">−0,6 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 0,1 %</td></tr>
+<tr><td>Arbeitskostenindex <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">1,9 %</td><td class="num">3,4 %</td><td class="num">3,4 %</td><td class="ctx">Niedrigster Wert seit dem 4. Quartal 2021</td></tr>
+</tbody></table></div>
+      <p>Euroraum: nur wenn bereits ein Wert für denselben Zeitraum vorliegt.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>Für die Grafiken ist JavaScript erforderlich. Die aktuellen Zahlen und die Erläuterungen sind auch ohne lesbar.</p></noscript>
+    <p class="loading">Daten werden geladen …</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>So lesen Sie die Zahlen</h2>
+      <p>Für Österreich gibt es zwei Arbeitslosenquoten. Diese Seite zeigt die Quote nach internationaler Definition, die in allen EU-Ländern nach denselben Regeln berechnet wird. Sie beruht auf einer Haushaltsbefragung und misst, welcher Anteil der Erwerbspersonen keine Arbeit hat und aktiv danach sucht. Die nationale Quote zählt dagegen die beim <a href="https://www.ams.at/" rel="noopener">Arbeitsmarktservice (AMS)</a> vorgemerkten Arbeitslosen und lässt Selbstständige außer Acht. Sie ist deshalb in der Regel höher. Die Monatswerte aus der Befragung können stark schwanken, daher sollte man immer mehrere Monate gemeinsam betrachten.</p>
+      <p>Offene Stellen zeigen, wie viele Arbeitskräfte die Unternehmen suchen. Erst im Verhältnis zur Arbeitslosigkeit wird sichtbar, wie angespannt der Arbeitsmarkt ist. Die Beveridge-Kurve stellt beides in einer Grafik dar. Normalerweise nehmen die offenen Stellen zu, wenn die Arbeitslosigkeit sinkt. Steigt beides gleichzeitig, passen Arbeitsuchende und offene Stellen möglicherweise schlechter zusammen.</p>
+      <p>Kollektivverträge zwischen Gewerkschaften und Arbeitgebern legen in Österreich für fast alle Beschäftigten Mindestlöhne fest. Der Tariflohnindex bildet sie Monat für Monat ab. Maßstab für die Lohnverhandlungen ist die Inflation der vergangenen zwölf Monate, die sogenannte rollierende Inflation. Die Kollektivvertragslöhne folgen den Preisen daher mit Verzögerung: Zieht die Inflation rasch an, sinken sie real und holen erst später wieder auf.</p>
+      <p>Der Arbeitskostenindex misst, was eine Arbeitsstunde den Arbeitgeber kostet. Er enthält auch Sozialbeiträge und Überzahlungen, also Löhne über dem kollektivvertraglichen Mindestlohn, und lässt sich mit anderen Ländern vergleichen.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Quellen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl (Österreich)</th><th>Quelle</th><th>Datensatz</th></tr></thead><tbody>
+<tr><td>Arbeitslosenquote</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=de" rel="noopener">une_rt_m</a></td></tr>
+<tr><td>Jugendarbeitslosenquote (unter 25 Jahre)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_m/default/table?lang=de" rel="noopener">une_rt_m</a></td></tr>
+<tr><td>Arbeitslosenquote, Quartalswerte</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/une_rt_q/default/table?lang=de" rel="noopener">une_rt_q</a></td></tr>
+<tr><td>Erwerbstätigenquote (20 bis 64 Jahre)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/lfsi_emp_q/default/table?lang=de" rel="noopener">lfsi_emp_q</a></td></tr>
+<tr><td>Erwerbstätige (VGR)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_pe/default/table?lang=de" rel="noopener">namq_10_pe</a></td></tr>
+<tr><td>Offene-Stellen-Quote</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/jvs_q_r21/default/table?lang=de" rel="noopener">jvs_q_r21</a></td></tr>
+<tr><td>Offene Stellen pro arbeitsloser Person</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>Kollektivvertragslöhne</td><td><a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>Reale Kollektivvertragslöhne</td><td><a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a>; <a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>Arbeitskostenindex</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/lc_lci_r2_q/default/table?lang=de" rel="noopener">lc_lci_r2_q</a></td></tr>
+</tbody></table></div>
+      <p>Jede Grafik lässt sich als Tabelle anzeigen oder als CSV-Datei herunterladen. Zu den Originaldaten:
+        <a href="https://ec.europa.eu/eurostat/de/">Eurostat</a> und
+        <a href="https://www.statistik.at/">Statistik Austria</a>.
+        Nächste Termine: <a href="../#calendar">Veröffentlichungskalender</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Quellen: <a href="https://ec.europa.eu/eurostat/de/" rel="noopener">Eurostat</a>, <a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a> und <a href="https://data.ecb.europa.eu/" rel="noopener">EZB</a>. Die Wachstumsraten werden aus den veröffentlichten Niveaus berechnet und mit jenen von Eurostat abgeglichen.</p>
+      <p>Zusammenstellung, Berechnungen und Grafiken stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. Quellenangabe: &bdquo;Stefan Girstmair, Wirtschafts-Dashboard Österreich&ldquo;. Für die zugrunde liegenden Statistiken gelten weiterhin die Nutzungsbedingungen der EZB, von <a href="https://ec.europa.eu/eurostat/de/help/copyright-notice" rel="noopener">Eurostat</a> und von Statistik Austria, die eine Nennung der Quelle verlangen. Für die hier berechneten Werte sind diese Institutionen nicht verantwortlich.</p>
+      <p>Ein persönliches Projekt von Stefan Girstmair, in der Freizeit entstanden und täglich automatisch aktualisiert. Es ist
+        keine offizielle Veröffentlichung der litauischen Zentralbank (Lietuvos bankas) oder einer anderen Institution und wird von
+        keiner solchen unterstützt. Ansichten und etwaige Fehler sind meine eigenen. Offizielle Analysen und Prognosen bieten die
+        <a href="https://www.oenb.at/" rel="noopener">Oesterreichische Nationalbank</a> und das <a href="https://www.wifo.ac.at/" rel="noopener">WIFO</a>.
+        Von mir gibt es auch ein <a href="https://stefangirstmair.github.io/lt-economy-dashboard/">Dashboard zur Wirtschaft Litauens</a> (auf Englisch).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">Website</a> (auf Englisch)</p>
+    </div>
+  </footer>
+</body>
+</html>

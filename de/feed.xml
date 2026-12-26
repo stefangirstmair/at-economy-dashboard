@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>Wirtschafts-Dashboard Österreich: neue Zahlen</title>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/</link>
+  <atom:link href="https://stefangirstmair.github.io/at-economy-dashboard/de/feed.xml" rel="self" type="application/rss+xml" />
+  <description>Jede neue Zahl zur österreichischen Wirtschaft kurz zusammengefasst: Konjunktur, Arbeitsmarkt, Preise, Tourismus, Wohnen und Staatsfinanzen.</description>
+  <language>de</language>
+  <item>
+  <title>Einzelhandelsumsätze, real, zum Vorjahr: 0,7 % im Oktober 2026</title>
+  <description>Nach −0,1 % im September 2026. Zehnjahresdurchschnitt: 0,4 %. Euroraum: 0,3 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">retail_trade.AT/Okt. 2026</guid>
+  <pubDate>Mon, 21 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Bauproduktion, zum Vorjahr: 4,3 % im Oktober 2026</title>
+  <description>Nach 3,9 % im September 2026. Zehnjahresdurchschnitt: 2,5 %. Euroraum: −3,2 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">construction.AT/Okt. 2026</guid>
+  <pubDate>Mon, 21 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Reales BIP, zum Vorjahr: 0,4 % im 3. Quartal 2026</title>
+  <description>Nach 0,7 % im 2. Quartal 2026. Zehnjahresdurchschnitt: 1,2 %. Euroraum: 1,3 %. Gegenüber dem Vorquartal: 0,2 %. Größte Beiträge zum Quartalswachstum: Nettoexporte +0,5 Prozentpunkte, Lagerveränderungen −0,3 Prozentpunkte.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">gdp_real.AT/Q3 2026</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Arbeitslosenquote: 6,6 % im Oktober 2026</title>
+  <description>Nach 6,4 % im September 2026. Zehnjahresdurchschnitt: 5,5 %. Euroraum: 6,6 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/</link>
+  <guid isPermaLink="false">unemp_rate.AT/Okt. 2026</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Erwerbstätige, zum Vorjahr: −0,4 % im 3. Quartal 2026</title>
+  <description>Nach −0,2 % im 2. Quartal 2026. Niedrigster Wert seit dem 1. Quartal 2021. Zehnjahresdurchschnitt: 0,9 %. Euroraum: 0,4 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/</link>
+  <guid isPermaLink="false">employment.AT/Q3 2026</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Lohnstückkosten, zum Vorjahr: 1,8 % im 3. Quartal 2026</title>
+  <description>Nach 1,7 % im 2. Quartal 2026. Zehnjahresdurchschnitt: 3,5 %. Euroraum: 2,3 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">ulc.AT/Q3 2026</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>BIP pro Kopf in % des EU-Durchschnitts: 118,2 % im Jahr 2025</title>
+  <description>Nach 119,7 % im Jahr 2024. Niedrigster Wert seit Beginn der Zeitreihe (1995). Zehnjahresdurchschnitt: 122,6 %. Euroraum: 103,2 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">gdp_pc_pps.AT/2025</guid>
+  <pubDate>Fri, 18 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Inflation (HVPI): 3,0 % im November 2026</title>
+  <description>Nach 3,5 % im Oktober 2026. Zehnjahresdurchschnitt: 3,6 %. Euroraum: 3,7 %. Größte Beiträge: Dienstleistungen +2,1 Prozentpunkte, Energie +0,9 Prozentpunkte.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/</link>
+  <guid isPermaLink="false">hicp.AT/Nov. 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Kerninflation: 2,9 % im November 2026</title>
+  <description>Unverändert gegenüber Oktober 2026. Zehnjahresdurchschnitt: 3,2 %. Euroraum: 2,4 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/inflation/</link>
+  <guid isPermaLink="false">hicp_core.AT/Nov. 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Industrieproduktion, zum Vorjahr: 2,0 % im Oktober 2026</title>
+  <description>Nach 1,9 % im September 2026. Zehnjahresdurchschnitt: 2,2 %. Euroraum: −0,4 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">industrial_production.AT/Okt. 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Arbeitskostenindex, zum Vorjahr: 1,9 % im 3. Quartal 2026</title>
+  <description>Nach 3,4 % im 2. Quartal 2026. Niedrigster Wert seit dem 4. Quartal 2021. Zehnjahresdurchschnitt: 4,5 %. Euroraum: 3,4 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/</link>
+  <guid isPermaLink="false">lci.AT/Q3 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Mieten, zum Vorjahr: 4,3 % im November 2026</title>
+  <description>Nach 3,6 % im Oktober 2026. Zehnjahresdurchschnitt: 4,1 %. Euroraum: 2,5 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/wohnen/</link>
+  <guid isPermaLink="false">rents.AT/Nov. 2026</guid>
+  <pubDate>Thu, 17 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Offene-Stellen-Quote: 2,8 % im 3. Quartal 2026</title>
+  <description>Unverändert gegenüber dem 2. Quartal 2026. Zehnjahresdurchschnitt: 3,6 %. Euroraum: 2,1 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/</link>
+  <guid isPermaLink="false">jvr.AT/Q3 2026</guid>
+  <pubDate>Wed, 16 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Kollektivvertragslöhne, zum Vorjahr: 2,7 % im November 2026</title>
+  <description>Nach 2,8 % im Oktober 2026. Zehnjahresdurchschnitt: 3,6 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/arbeitsmarkt/</link>
+  <guid isPermaLink="false">wages.AT/Nov. 2026</guid>
+  <pubDate>Tue, 15 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Warenexporte, zum Vorjahr, Dreimonatsdurchschnitt: 7,6 % im September 2026</title>
+  <description>Nach 11,2 % im August 2026. Zehnjahresdurchschnitt: 4,6 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">goods_exports.AT/Sep. 2026</guid>
+  <pubDate>Tue, 15 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Rendite zehnjähriger Staatsanleihen: 3,6 % im November 2026</title>
+  <description>Nach 3,7 % im Oktober 2026. Zehnjahresdurchschnitt: 1,5 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/</link>
+  <guid isPermaLink="false">gov_yield.AT/Nov. 2026</guid>
+  <pubDate>Fri, 11 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Nächtigungen, zum Vorjahr: 0,7 % im Oktober 2026</title>
+  <description>Nach 6,2 % im September 2026. Zehnjahresdurchschnitt: 4,2 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/tourismus/</link>
+  <guid isPermaLink="false">nights.AT/Okt. 2026</guid>
+  <pubDate>Fri, 04 Dec 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Wirtschaftsstimmung (Durchschnitt = 100): 95,9 im November 2026</title>
+  <description>Nach 94,6 im Oktober 2026. Höchster Wert seit Februar 2023. Zehnjahresdurchschnitt: 99,3. Euroraum: 95,8.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">esi.AT/Nov. 2026</guid>
+  <pubDate>Fri, 27 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Staatsverschuldung in % des BIP: 83,6 % im 2. Quartal 2026</title>
+  <description>Nach 82,7 % im 1. Quartal 2026. Höchster Wert seit dem 3. Quartal 2021. Zehnjahresdurchschnitt: 79,8 %. Euroraum: 88,8 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/</link>
+  <guid isPermaLink="false">gov_debt.AT/Q2 2026</guid>
+  <pubDate>Thu, 12 Nov 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Leistungsbilanzsaldo in % des BIP, Durchschnitt über vier Quartale: 2,1 % im 2. Quartal 2026</title>
+  <description>Nach 2,2 % im 1. Quartal 2026. Niedrigster Wert seit dem 4. Quartal 2023. Zehnjahresdurchschnitt: 1,7 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/</link>
+  <guid isPermaLink="false">current_account.AT/Q2 2026</guid>
+  <pubDate>Thu, 29 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Budgetsaldo in % des BIP, Durchschnitt über vier Quartale: −3,6 % im 2. Quartal 2026</title>
+  <description>Nach −3,8 % im 1. Quartal 2026. Höchster Wert seit dem 2. Quartal 2024. Zehnjahresdurchschnitt: −3,1 %. Euroraum: −3,2 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/staatsfinanzen/</link>
+  <guid isPermaLink="false">gov_balance.AT/Q2 2026</guid>
+  <pubDate>Wed, 21 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+  <item>
+  <title>Wohnimmobilienpreise, zum Vorjahr: 5,1 % im 2. Quartal 2026</title>
+  <description>Nach 2,8 % im 1. Quartal 2026. Höchster Wert seit dem 4. Quartal 2022. Zehnjahresdurchschnitt: 5,2 %. Euroraum: 4,0 %.</description>
+  <link>https://stefangirstmair.github.io/at-economy-dashboard/de/wohnen/</link>
+  <guid isPermaLink="false">house_prices.AT/Q2 2026</guid>
+  <pubDate>Thu, 01 Oct 2026 10:30:00 +0000</pubDate>
+</item>
+</channel>
+</rss>

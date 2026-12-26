@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BIP Österreich aktuell: Wirtschaftswachstum und Konjunktur</title>
+  <meta name="description" content="Reales BIP-Wachstum in Österreich, Wachstumsbeiträge, Industrie, Bau, Einzelhandel, Exporte und Lohnstückkosten im Vergleich mit Deutschland und dem Euroraum." />
+  <meta name="theme-color" content="#3b4a1e" />
+  <meta name="author" content="Stefan Girstmair" />
+  <link rel="canonical" href="https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/" />
+  <link rel="alternate" hreflang="en" href="https://stefangirstmair.github.io/at-economy-dashboard/growth/" />
+  <link rel="alternate" hreflang="de" href="https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/" />
+  <link rel="alternate" hreflang="x-default" href="https://stefangirstmair.github.io/at-economy-dashboard/growth/" />
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml" />
+  <!-- Sharing previews (Open Graph, X). og-image-de.png is a fixed picture with no data in it, so it never goes stale. -->
+  <meta property="og:site_name" content="Wirtschafts-Dashboard Österreich" />
+  <meta property="og:title" content="BIP Österreich aktuell: Wirtschaftswachstum und Konjunktur" />
+  <meta property="og:description" content="Reales BIP-Wachstum in Österreich, Wachstumsbeiträge, Industrie, Bau, Einzelhandel, Exporte und Lohnstückkosten im Vergleich mit Deutschland und dem Euroraum." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_AT" />
+  <meta property="og:url" content="https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/" />
+  <meta property="og:image" content="https://stefangirstmair.github.io/at-economy-dashboard/og-image-de.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Wirtschafts-Dashboard Österreich: Inflation in Österreich, Deutschland und im Euroraum" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:creator" content="@GirstmairStefan" />
+  <!-- Structured data. No licence is declared until DECISIONS O4 is resolved. -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"inLanguage":"de","name":"BIP Österreich aktuell: Wirtschaftswachstum und Konjunktur","isPartOf":{"name":"Wirtschafts-Dashboard Österreich","@type":"WebSite","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/"},"author":{"name":"Stefan Girstmair","@type":"Person","url":"https://stefangirstmair.github.io/"},"dateModified":"2026-12-21","@type":"WebPage","description":"Reales BIP-Wachstum in Österreich, Wachstumsbeiträge, Industrie, Bau, Einzelhandel, Exporte und Lohnstückkosten im Vergleich mit Deutschland und dem Euroraum.","url":"https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/"},{"itemListElement":[{"name":"Wirtschafts-Dashboard Österreich","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/","position":1,"@type":"ListItem"},{"name":"Konjunktur","item":"https://stefangirstmair.github.io/at-economy-dashboard/de/konjunktur/","position":2,"@type":"ListItem"}],"@type":"BreadcrumbList"}]}</script>
+  <!-- Google Analytics (same property as the distribution plotter) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-D0HC79KE8B"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-D0HC79KE8B');
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Roboto+Slab:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="alternate" type="application/rss+xml" title="Wirtschafts-Dashboard Österreich: neue Zahlen" href="../feed.xml" />
+  <link rel="stylesheet" href="../../assets/site.css" />
+  <!-- defer: no render blocking; deferred and module scripts still run in document order (d3, Plot, app.js) -->
+  <script defer src="../../vendor/d3-7.9.0.min.js"></script>
+  <script defer src="../../vendor/plot-0.6.16.umd.min.js"></script>
+  <script type="module" src="../../assets/app.js"></script>
+</head>
+<body data-section="growth">
+  <header class="site-header">
+    <div class="inner">
+      <div>
+        <h1>Wirtschaftswachstum und Konjunktur in Österreich</h1>
+        <p class="lede">Wie sich die österreichische Wirtschaft entwickelt, was sie antreibt und wie wettbewerbsfähig sie ist. Teil des <a href="../">Wirtschafts-Dashboards Österreich</a>.
+          <br />Ein persönliches Projekt von <a href="https://stefangirstmair.github.io/">Stefan Girstmair</a>.</p>
+        <p id="updated">Wird geladen …</p>
+      </div>
+      <div class="header-tools"><a class="theme-toggle lang-switch" href="../../growth/" hreflang="en" lang="en">English</a><button id="theme-toggle" class="theme-toggle" type="button">Dunkle Ansicht</button></div>
+    </div>
+  </header>
+
+  <nav class="site-nav" aria-label="Bereiche">
+    <div class="inner">
+      <!-- Static links for crawlers and no-JavaScript readers; app.js rebuilds the list -->
+      <ul id="nav-links">
+        <li><a href="../#overview">Überblick</a></li>
+        <li><a href="../konjunktur/" class="active" aria-current="page">Konjunktur</a></li>
+        <li><a href="../arbeitsmarkt/">Arbeitsmarkt</a></li>
+        <li><a href="../inflation/">Inflation</a></li>
+        <li><a href="../tourismus/">Tourismus</a></li>
+        <li><a href="../wohnen/">Wohnen</a></li>
+        <li><a href="../staatsfinanzen/">Staatsfinanzen</a></li>
+      </ul>
+      <div id="range" class="range-control"></div>
+    </div>
+  </nav>
+
+  <div class="about-wrap latest-wrap">
+    <section class="block" id="latest">
+      <h2>Aktuelle Zahlen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl</th><th>Zeitraum</th><th class="num">Österreich</th><th class="num">Vorperiode</th><th class="num">Euroraum</th><th>Zum Vergleich</th></tr></thead><tbody>
+<tr><td>Reales BIP <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">0,4 %</td><td class="num">0,7 %</td><td class="num">1,3 %</td><td class="ctx">Zehnjahresdurchschnitt 1,2 %</td></tr>
+<tr><td>Reales BIP <small>(Veränderung zum Vorquartal in %)</small></td><td>Q3 2026</td><td class="num main">0,2 %</td><td class="num">−0,2 %</td><td class="num">0,4 %</td><td class="ctx">Zehnjahresdurchschnitt 0,3 %</td></tr>
+<tr><td>Reales BIP pro Kopf <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">0,2 %</td><td class="num">0,5 %</td><td class="num">1,1 %</td><td class="ctx">Zehnjahresdurchschnitt 0,6 %</td></tr>
+<tr><td>Privater Konsum, real <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">0,7 %</td><td class="num">0,3 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 1,0 %</td></tr>
+<tr><td>Bruttoanlageinvestitionen, real <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">−0,4 %</td><td class="num">1,4 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 1,3 %</td></tr>
+<tr><td>Exporte von Waren und Dienstleistungen, real <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">1,0 %</td><td class="num">2,3 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 2,4 %</td></tr>
+<tr><td>Industrieproduktion <small>(Veränderung zum Vorjahr in %, Dreimonatsdurchschnitt)</small></td><td>Okt. 2026</td><td class="num main">1,3 %</td><td class="num">−0,1 %</td><td class="num">−0,8 %</td><td class="ctx">Zehnjahresdurchschnitt 2,2 %</td></tr>
+<tr><td>Bauproduktion <small>(Veränderung zum Vorjahr in %, Dreimonatsdurchschnitt)</small></td><td>Okt. 2026</td><td class="num main">3,6 %</td><td class="num">3,0 %</td><td class="num">−2,5 %</td><td class="ctx">Zehnjahresdurchschnitt 2,5 %</td></tr>
+<tr><td>Einzelhandelsumsätze, real <small>(Veränderung zum Vorjahr in %, Dreimonatsdurchschnitt)</small></td><td>Okt. 2026</td><td class="num main">0,4 %</td><td class="num">0,6 %</td><td class="num">0,6 %</td><td class="ctx">Zehnjahresdurchschnitt 0,4 %</td></tr>
+<tr><td>Warenexporte <small>(Veränderung zum Vorjahr in %, Dreimonatsdurchschnitt)</small></td><td>Sep. 2026</td><td class="num main">7,6 %</td><td class="num">11,2 %</td><td class="num">–</td><td class="ctx">Zehnjahresdurchschnitt 4,6 %</td></tr>
+<tr><td>Lohnstückkosten <small>(Veränderung zum Vorjahr in %)</small></td><td>Q3 2026</td><td class="num main">1,8 %</td><td class="num">1,7 %</td><td class="num">2,3 %</td><td class="ctx">Zehnjahresdurchschnitt 3,5 %</td></tr>
+<tr><td>Wirtschaftsstimmung (ESI) <small>(Index, langfristiger Durchschnitt = 100)</small></td><td>Nov. 2026</td><td class="num main">95,9</td><td class="num">94,6</td><td class="num">95,8</td><td class="ctx">Höchster Wert seit Februar 2023</td></tr>
+<tr><td>Leistungsbilanzsaldo <small>(Durchschnitt der letzten vier Quartale)</small></td><td>Q2 2026</td><td class="num main">2,1 %</td><td class="num">2,2 %</td><td class="num">–</td><td class="ctx">Niedrigster Wert seit dem 4. Quartal 2023</td></tr>
+<tr><td>BIP pro Kopf im EU-Vergleich <small>(in % des EU-Durchschnitts)</small></td><td>2025</td><td class="num main">118,2 %</td><td class="num">119,7 %</td><td class="num">103,2 %</td><td class="ctx">Niedrigster Wert seit Beginn der Zeitreihe (1995)</td></tr>
+</tbody></table></div>
+      <p>Euroraum: nur wenn bereits ein Wert für denselben Zeitraum vorliegt.</p>
+    </section>
+  </div>
+
+  <main id="content">
+    <noscript><p>Für die Grafiken ist JavaScript erforderlich. Die aktuellen Zahlen und die Erläuterungen sind auch ohne lesbar.</p></noscript>
+    <p class="loading">Daten werden geladen …</p>
+  </main>
+
+  <div class="about-wrap">
+    <section class="block" id="about">
+      <h2>So lesen Sie die Zahlen</h2>
+      <p>Das Bruttoinlandsprodukt (BIP) misst die Wirtschaftsleistung eines Landes, also den Wert aller im Inland erzeugten Waren und Dienstleistungen abzüglich der Vorleistungen. Aussagekräftig ist vor allem das reale, preisbereinigte BIP: Es zeigt, ob tatsächlich mehr produziert wurde oder ob nur die Preise gestiegen sind. Die Grafik zeigt zunächst die Veränderung zum Vorjahr. Über die Schaltflächen lässt sich auf die Veränderung zum Vorquartal wechseln. Sie macht Wendepunkte früher sichtbar, schwankt aber stärker. Die erste Zahl für ein Quartal ist oft eine Schnellschätzung, die später revidiert wird.</p>
+      <p>Österreichs Bevölkerung ist gewachsen. Das gesamte BIP kann daher zulegen, obwohl das BIP pro Kopf stagniert, und gerade dieses sagt mehr darüber aus, wie sich die Einkommen entwickeln. Woher das Wachstum kommt, zeigen die Wachstumsbeiträge von privatem und öffentlichem Konsum, Investitionen und Nettoexporten (Exporte minus Importe). Die Lagerveränderungen ergeben sich als Rest und enthalten auch statistische Differenzen. Sie sind deshalb mit Vorsicht zu interpretieren.</p>
+      <p>Das BIP liegt nur vierteljährlich vor. Ein aktuelleres Bild liefern Monatsindikatoren: Industrie- und Bauproduktion, Einzelhandelsumsätze und Warenexporte messen, was tatsächlich produziert und verkauft wurde. Wirtschaftsstimmung und Konsumentenvertrauen stammen aus Umfragen. Sie sind früher verfügbar, geben aber die Einschätzung der Unternehmen und Haushalte wieder und nicht deren tatsächliches Verhalten.</p>
+      <p>Die Lohnstückkosten geben an, wie viel Arbeitskosten auf eine produzierte Einheit entfallen. Steigen sie rascher als in Deutschland oder im Euroraum, werden österreichische Produkte im Vergleich zur Konkurrenz teurer oder die Gewinnspannen der Unternehmen schrumpfen. Der wichtigste Maßstab ist Deutschland, Österreichs größter Handelspartner. Italien lässt sich oben auf der Seite dazuschalten.</p>
+    </section>
+    <section class="block" id="sources">
+      <h2>Quellen</h2>
+      <div class="static-table"><table><thead><tr><th>Kennzahl (Österreich)</th><th>Quelle</th><th>Datensatz</th></tr></thead><tbody>
+<tr><td>Reales BIP</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=de" rel="noopener">namq_10_gdp</a></td></tr>
+<tr><td>Reales BIP pro Kopf</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>BIP-Wachstum</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td>Eigene Berechnung aus den Quelldaten</td></tr>
+<tr><td>Privater Konsum, real</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=de" rel="noopener">namq_10_gdp</a></td></tr>
+<tr><td>Bruttoanlageinvestitionen, real</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=de" rel="noopener">namq_10_gdp</a></td></tr>
+<tr><td>Exporte von Waren und Dienstleistungen, real</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=de" rel="noopener">namq_10_gdp</a></td></tr>
+<tr><td>Importe von Waren und Dienstleistungen, real</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_gdp/default/table?lang=de" rel="noopener">namq_10_gdp</a></td></tr>
+<tr><td>Industrieproduktion</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_inpr_m/default/table?lang=de" rel="noopener">sts_inpr_m</a></td></tr>
+<tr><td>Bauproduktion</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_copr_m/default/table?lang=de" rel="noopener">sts_copr_m</a></td></tr>
+<tr><td>Einzelhandelsumsätze, real</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_trtu_m/default/table?lang=de" rel="noopener">sts_trtu_m</a></td></tr>
+<tr><td>Warenexporte</td><td><a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a></td><td><a href="https://data.statistik.gv.at/web/meta.jsp?dataset=OGD_konjunkturmonitor_KonMon_1" rel="noopener">OGD_konjunkturmonitor_KonMon_1</a></td></tr>
+<tr><td>Lohnstückkosten</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/namq_10_lp_ulc/default/table?lang=de" rel="noopener">namq_10_lp_ulc</a></td></tr>
+<tr><td>Unternehmensinsolvenzen</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/sts_rb_q/default/table?lang=de" rel="noopener">sts_rb_q</a></td></tr>
+<tr><td>Wirtschaftsstimmung (ESI)</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/ei_bssi_m_r2/default/table?lang=de" rel="noopener">ei_bssi_m_r2</a></td></tr>
+<tr><td>Konsumentenvertrauen</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/ei_bssi_m_r2/default/table?lang=de" rel="noopener">ei_bssi_m_r2</a></td></tr>
+<tr><td>Leistungsbilanzsaldo</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/bop_gdp6_q/default/table?lang=de" rel="noopener">bop_gdp6_q</a></td></tr>
+<tr><td>BIP pro Kopf im EU-Vergleich</td><td><a href="https://ec.europa.eu/eurostat" rel="noopener">Eurostat</a></td><td><a href="https://ec.europa.eu/eurostat/databrowser/view/nama_10_pc/default/table?lang=de" rel="noopener">nama_10_pc</a></td></tr>
+</tbody></table></div>
+      <p>Jede Grafik lässt sich als Tabelle anzeigen oder als CSV-Datei herunterladen. Zu den Originaldaten:
+        <a href="https://ec.europa.eu/eurostat/de/">Eurostat</a> und
+        <a href="https://www.statistik.at/">Statistik Austria</a>.
+        Nächste Termine: <a href="../#calendar">Veröffentlichungskalender</a>.</p>
+    </section>
+  </div>
+
+  <footer class="site-footer">
+    <div class="inner">
+      <p>Quellen: <a href="https://ec.europa.eu/eurostat/de/" rel="noopener">Eurostat</a>, <a href="https://www.statistik.at/" rel="noopener">Statistik Austria</a> und <a href="https://data.ecb.europa.eu/" rel="noopener">EZB</a>. Die Wachstumsraten werden aus den veröffentlichten Niveaus berechnet und mit jenen von Eurostat abgeglichen.</p>
+      <p>Zusammenstellung, Berechnungen und Grafiken stehen unter der Lizenz <a href="https://creativecommons.org/licenses/by/4.0/deed.de" rel="license noopener">CC BY 4.0</a>. Quellenangabe: &bdquo;Stefan Girstmair, Wirtschafts-Dashboard Österreich&ldquo;. Für die zugrunde liegenden Statistiken gelten weiterhin die Nutzungsbedingungen der EZB, von <a href="https://ec.europa.eu/eurostat/de/help/copyright-notice" rel="noopener">Eurostat</a> und von Statistik Austria, die eine Nennung der Quelle verlangen. Für die hier berechneten Werte sind diese Institutionen nicht verantwortlich.</p>
+      <p>Ein persönliches Projekt von Stefan Girstmair, in der Freizeit entstanden und täglich automatisch aktualisiert. Es ist
+        keine offizielle Veröffentlichung der litauischen Zentralbank (Lietuvos bankas) oder einer anderen Institution und wird von
+        keiner solchen unterstützt. Ansichten und etwaige Fehler sind meine eigenen. Offizielle Analysen und Prognosen bieten die
+        <a href="https://www.oenb.at/" rel="noopener">Oesterreichische Nationalbank</a> und das <a href="https://www.wifo.ac.at/" rel="noopener">WIFO</a>.
+        Von mir gibt es auch ein <a href="https://stefangirstmair.github.io/lt-economy-dashboard/">Dashboard zur Wirtschaft Litauens</a> (auf Englisch).</p>
+      <p>&copy; Stefan Girstmair &mdash; <a href="https://stefangirstmair.github.io/" target="_blank" rel="noopener">Website</a> (auf Englisch)</p>
+    </div>
+  </footer>
+</body>
+</html>
